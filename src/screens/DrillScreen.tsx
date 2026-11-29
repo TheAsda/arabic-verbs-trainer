@@ -92,16 +92,24 @@ export function DrillScreen() {
    */
   const startDrill = useCallback(
     (launch: DrillLaunch) => {
-      setLastLaunch(launch);
       if (launch.kind === 'mistakes') {
         setPinnedVerbId(undefined);
-        const items = sampleSession(
+        const mistakeItems = sampleSession(
           buildMistakePool(allVerbs, mistakePool),
           'all',
         );
-        if (items.length > 0) beginSession(items);
-        return;
+        if (mistakeItems.length > 0) {
+          setLastLaunch(launch);
+          beginSession(mistakeItems);
+          return;
+        }
+        // Mistake Pool emptied since the button was rendered (every mistake
+        // graduated with a clean answer — e.g. «Ещё раз» after a fully clean
+        // mistake session): fall back to a regular filtered setup session
+        // instead of a silent no-op click.
+        launch = { kind: 'filtered' };
       }
+      setLastLaunch(launch);
       const config: DrillPoolConfig = {
         tags: prefs.drillSetup.tags,
         forms: prefs.drillSetup.forms,
