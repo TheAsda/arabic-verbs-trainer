@@ -18,7 +18,7 @@ import {
   countAvailable,
   countMistakePool,
 } from '../lib/drill';
-import { VERB_FORM_LABELS, VERB_FORM_ORDER, VERB_TAG_LABELS, VERB_TAG_ORDER } from '../lib/labels';
+import { VERB_FORM_LABELS, VERB_FORM_ORDER, VERB_TAG_LABELS, VERB_TAG_ORDER, INPUT_MODE_OPTIONS } from '../lib/labels';
 import { PRONOUN_SUBSET_PRESETS, type PronounSubset } from '../lib/pronouns';
 import type { VerbForm, VerbTag } from '../types/verb';
 import { usePrefs } from '../store/prefs';
@@ -28,12 +28,6 @@ import type { DrillLaunch } from './sessionController';
 
 /** Pronoun Subset options in display order (spec §4: «Все 13», «Основные (8)», «Единственное число (5)»). */
 const PRONOUN_SUBSET_OPTIONS: readonly PronounSubset[] = ['all13', 'core8', 'singular5'];
-
-/** Russian labels for the Input Mode segmented control. */
-const INPUT_MODE_OPTIONS = [
-  { value: 'picker', label: 'Конструктор' },
-  { value: 'typing', label: 'Клавиатура' },
-] as const;
 
 interface DrillSetupProps {
   /** Launch a session — the parent orchestrator builds the pool and switches phase. */
@@ -197,17 +191,17 @@ export function DrillSetup({ onStart }: DrillSetupProps) {
       <section className="flex flex-col gap-5 rounded-2xl border border-border bg-surface p-5 sm:p-6">
         <div className="flex flex-col gap-2.5">
           <h2 id="drill-tags-heading" className="text-sm font-semibold text-ink">
-            Глаголы
+            Теги глагола
           </h2>
           <PillGroup
-            groupLabel="Категории глаголов"
+            groupLabel="Теги глагола"
             options={VERB_TAG_ORDER}
             selected={setup.tags}
             onToggle={toggleTag}
             label={(tag) => VERB_TAG_LABELS[tag]}
           />
           <p className="text-xs leading-5 text-ink-muted">
-            Категории объединяются: подойдут глаголы с любой из выбранных меток.
+            Теги объединяются: подойдут глаголы с любым из выбранных тегов.
           </p>
         </div>
 

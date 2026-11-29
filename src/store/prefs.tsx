@@ -20,6 +20,7 @@ import {
 import type { VerbForm, VerbTag } from '../types/verb';
 import type { PronounSubset } from '../lib/pronouns';
 import { VERB_FORM_ORDER, VERB_TAG_ORDER } from '../lib/labels';
+import { SESSION_LENGTH_OPTIONS, type SessionLength } from '../lib/drill/types';
 import { readJson, writeJson } from '../lib/safeStorage';
 
 /** `localStorage` key for UI/filter preferences (spec §5: split versioned keys). */
@@ -28,10 +29,13 @@ export const PREFS_STORAGE_KEY = 'avt:prefs';
 /** Answer input mode: Morphological Picker (`Конструктор`) or typing (`Клавиатура`). */
 export type InputMode = 'picker' | 'typing';
 
-/** Fixed Drill Session length presets; `'all'` runs the whole filtered pool. */
-export type SessionLength = 10 | 20 | 30 | 'all';
-
-const SESSION_LENGTHS: readonly SessionLength[] = [10, 20, 30, 'all'];
+/**
+ * Fixed Drill Session length presets; `'all'` runs the whole filtered pool.
+ * Canonical type + preset list live in the drill engine (`lib/drill/types.ts`)
+ * — re-exported here so the persisted prefs shape stays importable from one
+ * place without redeclaring it.
+ */
+export type { SessionLength };
 
 export interface DrillSetupPrefs {
   /** Active Verb Tags with OR (union) matching; never empty (user story 10). */
@@ -80,7 +84,7 @@ function isPronounSubset(value: unknown): value is PronounSubset {
 }
 
 function isSessionLength(value: unknown): value is SessionLength {
-  return SESSION_LENGTHS.includes(value as SessionLength);
+  return SESSION_LENGTH_OPTIONS.includes(value as SessionLength);
 }
 
 function isVerbTag(value: unknown): value is VerbTag {

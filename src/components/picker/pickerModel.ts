@@ -7,18 +7,20 @@
  * Pure module: no React, no DOM. Components in this folder render it.
  *
  * Conventions:
- * - Slot values are the dataset's *display* forms: they may carry an anchoring
- *   tatweel (`ـ`) and keep their harakat; `joinMorphemes` strips the tatweel
- *   when joining for the live preview.
+ * - Slot values are display forms derived from the dataset via
+ *   {@link withDisplayTatweel}: affix values carry an anchoring tatweel (`ـ`)
+ *   so leading/trailing bare harakat never float on dotted circles (story 23);
+ *   `joinMorphemes` strips the tatweel when joining for the live preview.
  * - The empty string `""` is the explicit ∅ («нет») option. It is guaranteed
  *   first in the prefix/suffix option lists (stem slots never offer ∅ — a verb
  *   always has a real stem).
- * - `validatePickerAttempt` compares raw display forms with exact string
- *   equality (harakat included). Pool values are derived from the same dataset
- *   entries as the target `ConjugationEntry`, so a correct tile always matches
- *   its target byte-for-byte, including the tatweel.
+ * - Options and the validation target are derived through ONE helper
+ *   (`expectedTileValue`), so `validatePickerAttempt` compares exactly the
+ *   strings the tiles show — exact string equality, harakat and anchoring
+ *   tatweel included.
  */
 
+import { withDisplayTatweel } from '../../lib/arabic';
 import { getPools } from '../../lib/paradigmPools';
 import type { ConjugationEntry, Verb, VerbForm } from '../../types/verb';
 
@@ -102,6 +104,17 @@ function withEmptyFirst(values: readonly string[]): string[] {
 }
 
 /**
+ * Expected tile value for one dataset morpheme: affix display values are
+ * anchored with {@link withDisplayTatweel} (stems never start with a bare
+ * harakat and keep their raw stored form). THE single derivation shared by
+ * `getPickerSlotOptions`, `validatePickerAttempt` and `targetMorphemeFor`, so
+ * what the tiles show is byte-for-byte what validation compares against.
+ */
+function expectedTileValue(key: PickerSlotKey, morpheme: string): string {
+  return key === 'stem' ? morpheme : withDisplayTatweel(morpheme);
+}
+
+/**
  * Build the tile options for all three slots:
  * - prefix/suffix from the shared per-form paradigm pools (`getPools`),
  * - stem options from the current verb's own `stems` array only.
@@ -123,9 +136,9 @@ export function getPickerSlotOptions(
   }
 
   return {
-    prefix: withEmptyFirst(pools.prefixes),
-    stem: stems,
-    suffix: withEmptyFirst(pools.suffixes),
+    prefix: withEmptyFirst(pools.prefixes.map((value) => expectedTileValue('prefix', value))),
+    stem: stems.map((value) => expectedTileValue('stem', value)),
+    suffix: withEmptyFirst(pools.suffixes.map((value) => expectedTileValue('suffix', value))),
   };
 }
 
@@ -142,17 +155,18 @@ export interface PickerAttemptResult {
 
 /**
  * Validate a completed selection against the target conjugation entry with
- * exact tile matching — display forms compared verbatim, harakat included
- * (spec user story 25).
+ * exact tile matching — the tile's display form compared against the target
+ * derived through the same helper the option lists use (spec user story 25;
+ * anchoring tatweel included, story 23).
  */
 export function validatePickerAttempt(
   selected: ResolvedPickerSelection,
   entry: ConjugationEntry,
 ): PickerAttemptResult {
   const slotResults: [boolean, boolean, boolean] = [
-    selected.prefix === entry.morphemes.prefix,
-    selected.stem === entry.morphemes.stem,
-    selected.suffix === entry.morphemes.suffix,
+    selected.prefix === expectedTileValue('prefix', entry.morphemes.prefix),
+    selected.stem === expectedTileValue('stem', entry.morphemes.stem),
+    selected.suffix === expectedTileValue('suffix', entry.morphemes.suffix),
   ];
   return {
     slotResults,
@@ -165,9 +179,9 @@ export function slotResultFor(attempt: PickerAttemptResult, key: PickerSlotKey):
   return attempt.slotResults[SLOT_INDEX[key]];
 }
 
-/** The tile value the learner should have picked in a slot. */
+/** The tile value the learner should have picked in a slot (display form). */
 export function targetMorphemeFor(entry: ConjugationEntry, key: PickerSlotKey): string {
-  return entry.morphemes[key];
+  return expectedTileValue(key, entry.morphemes[key]);
 }
 
 /**

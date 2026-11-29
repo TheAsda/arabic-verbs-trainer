@@ -142,22 +142,25 @@ function parseItemKey(
 /**
  * Build the Mistake Pool session pool (story 44): active filters are ignored,
  * unique keys are kept in given order (the store's `mistakePool` is
- * oldest-first) and capped at 30 taken from the END — the most recently
- * practiced mistakes. Unknown verbs and malformed keys are skipped safely.
- * The pool keeps `recency` sampling: sessions prioritize the most recent
- * mistakes while still avoiding back-to-back same-verb items when > 1 verb
- * is present.
+ * oldest-first) and capped at {@link MISTAKE_POOL_CAP} taken from the END —
+ * the most recently practiced mistakes. Unknown verbs and malformed keys are
+ * skipped safely. Pass `cap: Number.POSITIVE_INFINITY` to lift the cap — the
+ * story-35 «Повторить ошибки (N)» path does that so the queued items are
+ * exactly the N the summary showed. The pool keeps `recency` sampling:
+ * sessions prioritize the most recent mistakes while still avoiding
+ * back-to-back same-verb items when > 1 verb is present.
  */
 export function buildMistakePool(
   verbs: readonly Verb[],
   mistakeKeys: readonly string[],
+  cap: number = MISTAKE_POOL_CAP,
 ): DrillPool {
   const verbsById = buildVerbIndex(verbs);
 
   // Walk newest → oldest (reverse of the oldest-first input), dedupe, cap.
   const cappedKeys: string[] = [];
   const seen = new Set<string>();
-  for (let i = mistakeKeys.length - 1; i >= 0 && cappedKeys.length < MISTAKE_POOL_CAP; i--) {
+  for (let i = mistakeKeys.length - 1; i >= 0 && cappedKeys.length < cap; i--) {
     const key = mistakeKeys[i];
     if (seen.has(key)) continue;
     seen.add(key);

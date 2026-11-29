@@ -14,9 +14,11 @@
  *   line-height via the shared `ar-cell` scale).
  * - Actions:
  *   - `Повторить ошибки (N)` — only when N > 0; launches a Mistake Pool
- *     session (engine `repeatMistakes` payload is the count; the session
- *     itself covers this session's mistakes plus any accumulated ones —
- *     pool contract) through the `sessionController` registry.
+ *     session of EXACTLY the N shown (story 35): the button passes the
+ *     engine's `repeatMistakes` keys through the `sessionController`
+ *     registry, so the pool is built from this session's mistakes alone
+ *     (Drill Setup's own button keeps launching the whole accumulated pool
+ *     per story 44).
  *   - `Ещё раз` — fresh session with the same setup config, i.e. re-runs the
  *     same session kind the just-finished one was launched with (filtered /
  *     mistake / pinned).
@@ -118,8 +120,11 @@ export function SessionSummary({
     else startFilteredDrill();
   }, [previousLaunch]);
 
-  /** «Повторить ошибки (N)»: Mistake Pool session, filters ignored. */
-  const repeatMistakes = useCallback(() => startMistakeDrill(), []);
+  /** «Повторить ошибки (N)»: queue exactly the N shown (story 35). */
+  const repeatMistakes = useCallback(
+    () => startMistakeDrill(summary.repeatMistakes),
+    [summary.repeatMistakes],
+  );
 
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">

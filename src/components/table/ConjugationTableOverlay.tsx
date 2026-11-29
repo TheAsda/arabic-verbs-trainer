@@ -9,8 +9,9 @@
  * - `highlight { form, pronounId }` marks the active cell with the accent
  *   border/background; `initialFormTab` auto-selects the active Verb Form
  *   tab on mobile (`< 768px`).
- * - `compact` mode omits the `Тренировать этот глагол` CTA (mid-drill peek);
- *   in non-compact mode the CTA renders only when `onDrill` is provided.
+ * - No drill CTA: the mid-drill peek must not launch anything — the
+ *   standalone page (`ConjugationTablePage`) owns the «Тренировать этот
+ *   глагол» CTA.
  * - The `Огласовки` toggle inside shares the persisted
  *   `showHarakatInTable` pref with the standalone table page.
  */
@@ -35,14 +36,6 @@ export interface ConjugationTableOverlayProps {
   highlight?: ConjugationHighlight | null;
   /** Verb Form tab preselected on mobile (user story 30). */
   initialFormTab?: VerbForm;
-  /** Omit the `Тренировать этот глагол` CTA (mid-drill peek, spec §4). */
-  compact?: boolean;
-  /**
-   * Launch handler for the non-compact CTA. The overlay stays router- and
-   * store-agnostic: the host decides how a Single-verb Drill starts
-   * (e.g. `startPinnedDrill(verbId)` + navigate to `#/`).
-   */
-  onDrill?: () => void;
 }
 
 export function ConjugationTableOverlay({
@@ -51,8 +44,6 @@ export function ConjugationTableOverlay({
   onClose,
   highlight = null,
   initialFormTab,
-  compact = false,
-  onDrill,
 }: ConjugationTableOverlayProps) {
   const { prefs } = usePrefs();
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -150,15 +141,6 @@ export function ConjugationTableOverlay({
             highlight={highlight}
             initialFormTab={initialFormTab}
           />
-          {!compact && onDrill ? (
-            <button
-              type="button"
-              onClick={onDrill}
-              className="mt-5 min-h-11 w-full rounded-lg bg-accent px-4 text-sm font-semibold text-white transition-colors hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:w-auto"
-            >
-              Тренировать этот глагол
-            </button>
-          ) : null}
         </div>
       </div>
     </div>

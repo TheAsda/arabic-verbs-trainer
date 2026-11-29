@@ -16,8 +16,9 @@
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { getVerbById } from '../data/verbs';
 import { MEASURE_LABELS, VERB_TAG_LABELS } from '../lib/labels';
+import { formatVerbProgress } from '../library/progressLabel';
 import { usePrefs } from '../store/prefs';
-import { FORMS_PER_VERB, useProgress } from '../store/progress';
+import { useProgress } from '../store/progress';
 import { startPinnedDrill } from './sessionController';
 import {
   ConjugationTable,
@@ -82,9 +83,7 @@ export function ConjugationTablePage() {
                 : 'bg-surface-muted text-ink-muted'
             }`}
           >
-            {stats.status === 'studied'
-              ? `${stats.mastered}/${FORMS_PER_VERB} · ${stats.accuracy}%`
-              : 'Не изучался'}
+            {formatVerbProgress(stats)}
           </span>
         </div>
 

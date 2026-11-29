@@ -1,5 +1,6 @@
 /**
- * Russian display labels for Verb Forms, Verb Tags and Measures (ticket 12, item 7).
+ * Russian display labels for Verb Forms, Verb Tags, Measures, and the Input
+ * Mode segmented control (ticket 12, item 7; stories 16–17).
  *
  * Pure module, no React.
  */
@@ -37,3 +38,14 @@ export const MEASURE_LABELS: Record<Measure, string> = {
 
 /** Canonical display order of the Measures. */
 export const MEASURE_ORDER: readonly Measure[] = ['I', 'II', 'III', 'IV', 'Iq'];
+
+/**
+ * Input Mode segmented control options (`Конструктор` / `Клавиатура`) —
+ * single source shared by Drill Setup and the Active Drill (stories 16–17).
+ * `value` matches the persisted `InputMode` pref (`'picker' | 'typing'`)
+ * structurally, so this pure module needs no store import.
+ */
+export const INPUT_MODE_OPTIONS = [
+  { value: 'picker', label: 'Конструктор' },
+  { value: 'typing', label: 'Клавиатура' },
+] as const;
