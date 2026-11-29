@@ -31,13 +31,14 @@ import {
   type DrillItem,
   type DrillPoolConfig,
   type DrillSession,
-  type SessionSummary,
+  type SessionSummary as SessionSummaryData,
 } from '../lib/drill';
 import { usePrefs } from '../store/prefs';
 import { useProgress } from '../store/progress';
 import { allVerbs } from '../data/verbs';
 import { ActiveDrill } from './ActiveDrill';
 import { DrillSetup } from './DrillSetup';
+import { SessionSummary } from './SessionSummary';
 import {
   consumePendingLaunch,
   registerDrillSessionController,
@@ -47,34 +48,6 @@ import {
 /** The Тренировка tab phases (spec §4). */
 export type DrillPhase = 'idle' | 'active' | 'summary';
 
-/**
- * TEMPORARY extension point (ticket 20 replaces it): the Session Summary
- * phase. The active phase hands a finished summary over via `onComplete`.
- */
-function SummaryPlaceholder({
-  summary,
-  onExit,
-}: {
-  summary: SessionSummary;
-  onExit(): void;
-}) {
-  return (
-    <section className="mx-auto w-full max-w-2xl rounded-2xl border border-border bg-surface p-6 sm:p-8">
-      <h1 className="text-xl font-bold tracking-tight text-ink">Итоги сессии</h1>
-      <p className="mt-2 text-sm tabular-nums text-ink-muted">
-        Экран итогов появится здесь (тикет 20). Ответлено: {summary.answered} из {summary.total}.
-      </p>
-      <button
-        type="button"
-        onClick={onExit}
-        className="mt-6 min-h-11 rounded-lg border border-border px-4 text-sm font-medium text-ink-muted transition-colors hover:bg-surface-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      >
-        К настройкам
-      </button>
-    </section>
-  );
-}
-
 export function DrillScreen() {
   const { prefs } = usePrefs();
   const { recordOutcome, mistakePool } = useProgress();
@@ -82,7 +55,13 @@ export function DrillScreen() {
 
   const [phase, setPhase] = useState<DrillPhase>('idle');
   const [session, setSession] = useState<DrillSession | null>(null);
-  const [summary, setSummary] = useState<SessionSummary | null>(null);
+  const [summary, setSummary] = useState<SessionSummaryData | null>(null);
+  /**
+   * Launch that started the current/latest session: the Session Summary's
+   * «Ещё раз» re-runs the same session kind (story 35) through the session
+   * controller, and a pinned re-run keeps its `verbId`.
+   */
+  const [lastLaunch, setLastLaunch] = useState<DrillLaunch>({ kind: 'filtered' });
   /**
    * Pinned Single-verb Drill marker for the running session (story 34):
    * «Завершить» with 0 answered items must land on the Verb Library instead
@@ -113,6 +92,7 @@ export function DrillScreen() {
    */
   const startDrill = useCallback(
     (launch: DrillLaunch) => {
+      setLastLaunch(launch);
       if (launch.kind === 'mistakes') {
         setPinnedVerbId(undefined);
         const items = sampleSession(
@@ -189,8 +169,16 @@ export function DrillScreen() {
   }
 
   if (phase === 'summary' && summary) {
-    // Ticket 20 replaces SummaryPlaceholder with the Session Summary view.
-    return <SummaryPlaceholder summary={summary} onExit={returnToSetup} />;
+    // Ticket 20: Session Summary view (score, review list, actions). «Ещё
+    // раз» / «Повторить ошибки» route back through the session controller;
+    // «Настройки» is this orchestrator's `returnToSetup`.
+    return (
+      <SessionSummary
+        summary={summary}
+        previousLaunch={lastLaunch}
+        onExit={returnToSetup}
+      />
+    );
   }
 
   return <DrillSetup onStart={startDrill} />;
