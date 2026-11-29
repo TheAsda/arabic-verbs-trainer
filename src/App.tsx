@@ -1,6 +1,6 @@
-import { Navigate, NavLink, Route, Routes, useParams } from 'react-router-dom'
-import { PlaceholderPage } from './components/PlaceholderPage'
+import { Navigate, NavLink, Route, Routes } from 'react-router-dom'
 import { DrillScreen } from './screens/DrillScreen'
+import { ConjugationTablePage } from './screens/ConjugationTablePage'
 import { VerbLibrary } from './screens/VerbLibrary'
 import { PrefsProvider } from './store/prefs'
 import { ProgressProvider } from './store/progress'
@@ -19,16 +19,6 @@ function tabClassName({ isActive }: { isActive: boolean }) {
       ? 'bg-accent-tint text-accent'
       : 'text-ink-muted hover:bg-surface-muted hover:text-ink',
   ].join(' ')
-}
-
-function ConjugationTablePlaceholder() {
-  const { id } = useParams<{ id: string }>()
-  return (
-    <PlaceholderPage
-      title="Таблица спряжения"
-      description={`Полная парадигма глагола «${id ?? ''}» по формам: прошедшее, настоящее, повелительное.`}
-    />
-  )
 }
 
 /**
@@ -72,7 +62,7 @@ function AppShell() {
         <Routes>
           <Route path="/" element={<DrillScreen />} />
           <Route path="/verbs" element={<VerbLibrary />} />
-          <Route path="/verbs/:id" element={<ConjugationTablePlaceholder />} />
+          <Route path="/verbs/:id" element={<ConjugationTablePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
