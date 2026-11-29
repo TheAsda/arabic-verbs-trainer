@@ -3,9 +3,11 @@
  * `idle → active → summary` (spec §4, ticket 18).
  *
  * - `idle` renders `DrillSetup` (this ticket).
- * - `active` renders the drill session — ticket 19 replaces the placeholder;
- *   it receives the started `DrillSession` and drives the pure engine
- *   (recordAnswer / markDontKnow / markPeek / advance) through `setSession`.
+ * - `active` renders `ActiveDrill` (ticket 19): the view receives the started
+ *   `DrillSession`, drives the pure engine (recordAnswer / markDontKnow /
+ *   markPeek / advance) through `onSessionChange={setSession}`, and reports
+ *   exits via `onComplete` (→ `summary`) / `onAbort` (→ setup, or the Verb
+ *   Library for a pinned Single-verb Drill — story 34).
  * - `summary` renders the Session Summary — ticket 20 replaces the
  *   placeholder; it calls `finishEarly(session)` / reads `buildSummary`
  *   results, then `returnToSetup()` to come back.
@@ -20,6 +22,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import {
   buildMistakePool,
   buildPool,
@@ -33,6 +36,7 @@ import {
 import { usePrefs } from '../store/prefs';
 import { useProgress } from '../store/progress';
 import { allVerbs } from '../data/verbs';
+import { ActiveDrill } from './ActiveDrill';
 import { DrillSetup } from './DrillSetup';
 import {
   consumePendingLaunch,
@@ -44,38 +48,8 @@ import {
 export type DrillPhase = 'idle' | 'active' | 'summary';
 
 /**
- * TEMPORARY extension point (ticket 19 replaces it): minimal confirmation
- * that a session started. «Завершить» with 0 answered items aborts back to
- * the setup, mirroring the engine's `finishEarly` semantics.
- */
-function ActiveDrillPlaceholder({
-  session,
-  onExit,
-}: {
-  session: DrillSession;
-  onExit(): void;
-}) {
-  return (
-    <section className="mx-auto w-full max-w-2xl rounded-2xl border border-border bg-surface p-6 sm:p-8">
-      <h1 className="text-xl font-bold tracking-tight text-ink">Сессия запущена</h1>
-      <p className="mt-2 text-sm tabular-nums text-ink-muted">
-        Вопросов в сессии: {session.items.length}. Экран тренировки появится здесь (тикет 19).
-      </p>
-      <button
-        type="button"
-        onClick={onExit}
-        className="mt-6 min-h-11 rounded-lg border border-border px-4 text-sm font-medium text-ink-muted transition-colors hover:bg-surface-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      >
-        Вернуться к настройкам
-      </button>
-    </section>
-  );
-}
-
-/**
  * TEMPORARY extension point (ticket 20 replaces it): the Session Summary
- * phase. Nothing sets `summary` yet in this ticket — the phase exists so the
- * state machine is complete.
+ * phase. The active phase hands a finished summary over via `onComplete`.
  */
 function SummaryPlaceholder({
   summary,
@@ -104,10 +78,17 @@ function SummaryPlaceholder({
 export function DrillScreen() {
   const { prefs } = usePrefs();
   const { recordOutcome, mistakePool } = useProgress();
+  const navigate = useNavigate();
 
   const [phase, setPhase] = useState<DrillPhase>('idle');
   const [session, setSession] = useState<DrillSession | null>(null);
   const [summary, setSummary] = useState<SessionSummary | null>(null);
+  /**
+   * Pinned Single-verb Drill marker for the running session (story 34):
+   * «Завершить» with 0 answered items must land on the Verb Library instead
+   * of Drill Setup. Filtered / mistake sessions keep it `undefined`.
+   */
+  const [pinnedVerbId, setPinnedVerbId] = useState<string | undefined>(undefined);
 
   /** Start a session over a sampled item order and switch to the active phase. */
   const beginSession = useCallback(
@@ -133,6 +114,7 @@ export function DrillScreen() {
   const startDrill = useCallback(
     (launch: DrillLaunch) => {
       if (launch.kind === 'mistakes') {
+        setPinnedVerbId(undefined);
         const items = sampleSession(
           buildMistakePool(allVerbs, mistakePool),
           'all',
@@ -146,6 +128,7 @@ export function DrillScreen() {
         pronounSubset: prefs.drillSetup.pronounSubset,
         pinnedVerbId: launch.kind === 'pinned' ? launch.verbId : undefined,
       };
+      setPinnedVerbId(launch.kind === 'pinned' ? launch.verbId : undefined);
       const items = sampleSession(buildPool(allVerbs, config), prefs.drillSetup.sessionLength);
       if (items.length > 0) beginSession(items);
     },
@@ -175,12 +158,34 @@ export function DrillScreen() {
     setSession(null);
     setSummary(null);
     setPhase('idle');
+    setPinnedVerbId(undefined);
   }, []);
 
+  /**
+   * Active-phase abort («Завершить» with 0 answered items, story 34):
+   * Drill Setup — or the Verb Library for a pinned Single-verb Drill.
+   */
+  const abortActiveSession = useCallback(() => {
+    const pinned = pinnedVerbId !== undefined;
+    returnToSetup();
+    if (pinned) navigate('/verbs');
+  }, [pinnedVerbId, returnToSetup, navigate]);
+
   if (phase === 'active' && session) {
-    // Ticket 19 replaces ActiveDrillPlaceholder with the real drill view;
-    // session state + setSession stay here in the orchestrator.
-    return <ActiveDrillPlaceholder session={session} onExit={returnToSetup} />;
+    // Ticket 19's active drill view; session state + setSession stay here in
+    // the orchestrator, the view drives the pure engine through them.
+    return (
+      <ActiveDrill
+        session={session}
+        onSessionChange={setSession}
+        onComplete={(finished) => {
+          setSummary(finished);
+          setSession(null);
+          setPhase('summary');
+        }}
+        onAbort={abortActiveSession}
+      />
+    );
   }
 
   if (phase === 'summary' && summary) {
