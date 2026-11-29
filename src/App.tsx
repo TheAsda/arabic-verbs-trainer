@@ -38,8 +38,9 @@ export default function App() {
 function AppShell() {
   return (
     <div className="flex min-h-svh flex-col bg-canvas">
-      {/* Single-row 56px sticky header (spec §1) */}
-      <header className="sticky top-0 z-40 border-b border-border bg-surface">
+      {/* Single-row 56px sticky header (spec §1); top inset keeps the row clear of
+          the notch in landscape / standalone mode under `viewport-fit=cover`. */}
+      <header className="sticky top-0 z-40 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-4">
           <div className="flex min-h-11 items-center gap-2.5">
             <img src="./icon.svg" alt="" width={28} height={28} className="h-7 w-7" />
