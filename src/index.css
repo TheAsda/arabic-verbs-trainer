@@ -1,1 +1,124 @@
 @import "tailwindcss";
+
+/*
+ * Design tokens — spec §6 Visual Design System (light-only in v1).
+ * Tailwind v4 maps every `--color-*` / `--font-*` token below into the
+ * utility theme, so `bg-canvas`, `text-ink`, `bg-accent`, `font-arabic`,
+ * `border-border-strong`, `text-correct`, `bg-mistake-surface`,
+ * `text-fusion`, … all exist alongside the palette custom properties
+ * emitted on `:root` for plain-CSS consumers (spec §6).
+ *
+ * Prefer CSS logical utilities (ms-/me-/ps-/pe-/text-start/text-end) in
+ * markup so components stay direction-agnostic.
+ */
+@theme {
+  /* Surfaces */
+  --color-canvas: #faf8f5; /* warm alabaster app background */
+  --color-surface: #ffffff; /* cards, header */
+  --color-surface-muted: #f3efe9; /* chips, wells, hover fills */
+
+  /* Borders */
+  --color-border: #e7e2da;
+  --color-border-strong: #d6cfc4;
+
+  /* Ink (Russian UI text) */
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534e;
+
+  /* Accent (emerald-teal) */
+  --color-accent: #0f766e;
+  --color-accent-hover: #115e59;
+  --color-accent-tint: #e6f4f1;
+
+  /* Correct feedback: text / surface / border */
+  --color-correct: #15803d;
+  --color-correct-surface: #dcfce7;
+  --color-correct-border: #86efac;
+
+  /* Mistake feedback: text / surface / border */
+  --color-mistake: #b91c1c;
+  --color-mistake-surface: #fee2e2;
+  --color-mistake-border: #fca5a5;
+
+  /* Orthographic Fusion / peek penalty: text / surface / border */
+  --color-fusion: #92400e;
+  --color-fusion-surface: #fef3c7;
+  --color-fusion-border: #fcd34d;
+
+  /* Typography: Inter for the Russian LTR UI, Noto Naskh Arabic for Arabic */
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-arabic: "Noto Naskh Arabic", "Noto Naskh", "Amiri", "Traditional Arabic", serif;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/*
+ * Bidi-isolated Arabic container (spec §6 / user story 49).
+ *
+ * Markup contract: pair this class with explicit `dir="rtl" lang="ar"`
+ * attributes (CSS cannot set them), e.g.
+ *   <p dir="rtl" lang="ar" className="ar ar-prompt">كَتَبَ</p>
+ *
+ * `unicode-bidi: isolate` keeps adjacent Russian punctuation from jumping
+ * into the Arabic run. No `overflow: hidden` is allowed anywhere Arabic
+ * renders, so Naskh harakat and shadda never clip.
+ */
+.ar {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+/*
+ * Arabic sizing / line-height scale (spec §6). `padding-block` gives the
+ * tall Naskh ascenders and stacked harakat room to breathe.
+ *
+ *   ar-preview — picker/join live preview & answer reveal: 2rem–2.5rem / 2.0
+ *   ar-prompt  — prompt citation form & pronoun:          1.75rem–2rem / 1.9
+ *   ar-tile    — picker tiles & typing input:             1.5rem / 1.9
+ *   ar-cell    — conjugation table cells & verb cards:    1.375rem / 1.9
+ */
+.ar-preview,
+.ar-prompt,
+.ar-tile,
+.ar-cell {
+  padding-block: 0.25rem;
+}
+
+.ar-preview {
+  font-size: 2rem;
+  line-height: 2;
+}
+
+.ar-prompt {
+  font-size: 1.75rem;
+  line-height: 1.9;
+}
+
+.ar-tile {
+  font-size: 1.5rem;
+  line-height: 1.9;
+}
+
+.ar-cell {
+  font-size: 1.375rem;
+  line-height: 1.9;
+}
+
+@media (min-width: 640px) {
+  .ar-preview {
+    font-size: 2.5rem;
+  }
+
+  .ar-prompt {
+    font-size: 2rem;
+  }
+}
