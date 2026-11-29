@@ -560,7 +560,7 @@ export function ActiveDrill({
       ) : null}
 
       {/* Conjugation Table peek overlay (ticket 22): non-destructive, active-cell highlight,
-          mobile auto-tab, no CTA mid-drill. Penalty banner floats above it on a pre-submit peek. */}
+          mobile auto-tab, no drill CTA mid-drill. Penalty banner floats above it on a pre-submit peek. */}
       {peekOpen && showPeekPenalty ? (
         <p
           role="status"
@@ -575,7 +575,6 @@ export function ActiveDrill({
         onClose={() => setPeekOpen(false)}
         highlight={{ form: item.verbForm, pronounId: item.pronounId }}
         initialFormTab={item.verbForm}
-        compact
       />
     </div>
   );

@@ -66,11 +66,6 @@ export const PRONOUN_ORDER_INDEX: Record<PronounId, number> = Object.fromEntries
   PRONOUNS.map((p, index) => [p.id, index]),
 ) as Record<PronounId, number>;
 
-/** Look up a pronoun by id. */
-export function getPronoun(id: PronounId): PronounInfo {
-  return PRONOUN_BY_ID[id];
-}
-
 /** The 5 second-person pronouns allowed in the imperative, in table order. */
 export const IMPERATIVE_PRONOUN_IDS: readonly ImperativePronounId[] = [
   '2sg_m',
@@ -85,11 +80,6 @@ export const IMPERATIVE_PRONOUNS: Record<ImperativePronounId, PronounInfo> =
   Object.fromEntries(
     IMPERATIVE_PRONOUN_IDS.map((id) => [id, PRONOUN_BY_ID[id]]),
   ) as Record<ImperativePronounId, PronounInfo>;
-
-/** Look up an imperative pronoun by id. */
-export function getImperativePronoun(id: ImperativePronounId): PronounInfo {
-  return IMPERATIVE_PRONOUNS[id];
-}
 
 /** Pronoun Subset preset id, as persisted in `avt:prefs` (spec §5). */
 export type PronounSubset = 'all13' | 'core8' | 'singular5';
