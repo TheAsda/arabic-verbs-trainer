@@ -197,17 +197,17 @@ export function DrillSetup({ onStart }: DrillSetupProps) {
       <section className="flex flex-col gap-5 rounded-2xl border border-border bg-surface p-5 sm:p-6">
         <div className="flex flex-col gap-2.5">
           <h2 id="drill-tags-heading" className="text-sm font-semibold text-ink">
-            Глаголы
+            Теги глагола
           </h2>
           <PillGroup
-            groupLabel="Категории глаголов"
+            groupLabel="Теги глагола"
             options={VERB_TAG_ORDER}
             selected={setup.tags}
             onToggle={toggleTag}
             label={(tag) => VERB_TAG_LABELS[tag]}
           />
           <p className="text-xs leading-5 text-ink-muted">
-            Категории объединяются: подойдут глаголы с любой из выбранных меток.
+            Теги объединяются: подойдут глаголы с любым из выбранных тегов.
           </p>
         </div>
 

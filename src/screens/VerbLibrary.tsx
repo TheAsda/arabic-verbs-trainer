@@ -152,7 +152,7 @@ export function VerbLibrary() {
             ) : null}
           </div>
 
-          <div role="group" aria-label="Категории глаголов" className="flex flex-wrap gap-2">
+          <div role="group" aria-label="Теги глагола" className="flex flex-wrap gap-2">
             {TAG_FILTER_OPTIONS.map((option) => {
               const active = tag === option.value;
               return (
@@ -189,7 +189,7 @@ export function VerbLibrary() {
         >
           <p className="text-base font-medium text-ink">Ничего не найдено</p>
           <p className="max-w-prose text-sm text-ink-muted">
-            Попробуйте изменить запрос или снять фильтр по категории.
+            Попробуйте изменить запрос или снять фильтр по тегам.
           </p>
           <button
             type="button"
