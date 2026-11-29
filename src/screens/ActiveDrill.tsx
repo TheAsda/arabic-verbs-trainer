@@ -25,6 +25,9 @@
  *   post-submit peek is free (story 31).
  * - `Завершить` has no confirmation modal: the engine's `finishEarly` returns
  *   the summary when ≥ 1 item is resolved and `abort` otherwise (story 34).
+ * - Pinned Single-verb Drills (story 38) show an «Отдельная тренировка:
+ *   كَتَبَ» indicator and a «← Все глаголы» unpin button that aborts the
+ *   session and returns to Drill Setup idle.
  * - Missed / skipped / peeked items are never re-queued: the session walks a
  *   fixed sampled order and completion is detected right after `advance`.
  *
@@ -72,6 +75,7 @@ import { ConjugationTableOverlay } from '../components/table';
 import { allVerbs } from '../data/verbs';
 import type { InputMode } from '../store/prefs';
 import { usePrefs } from '../store/prefs';
+import type { Verb } from '../types/verb';
 
 /** Exact inline penalty notice for a pre-submit Conjugation Table peek (story 31). */
 const PEEK_PENALTY_BANNER = 'Просмотр до ответа засчитается как ошибка';
@@ -79,6 +83,10 @@ const PEEK_PENALTY_BANNER = 'Просмотр до ответа засчитае
 export interface ActiveDrillProps {
   /** Engine session state owned by the `DrillScreen` orchestrator. */
   session: DrillSession;
+  /** Non-`undefined` during a pinned Single-verb Drill (story 38): shows the pin indicator row. */
+  pinnedVerb?: Verb;
+  /** Story 38 «← Все глаголы» unpin: abort the session and return to Drill Setup idle. */
+  onUnpin(): void;
   /** Push an engine transition (`recordAnswer`/`markDontKnow`/`markPeek`/`advance`) into the orchestrator. */
   onSessionChange(next: DrillSession): void;
   /** Queue exhausted or `Завершить` with ≥ 1 answered item: hand the summary to ticket 20's phase. */
@@ -141,6 +149,8 @@ function RevealAnswer({
 
 export function ActiveDrill({
   session,
+  pinnedVerb,
+  onUnpin,
   onSessionChange,
   onComplete,
   onAbort,
@@ -388,6 +398,31 @@ export function ActiveDrill({
 
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-col gap-4">
+      {/* Pinned Single-verb Drill indicator + unpin (story 38). Unpin aborts
+          the session (answered items stay persisted) and returns to Drill
+          Setup idle via the orchestrator's `onUnpin`. */}
+      {pinnedVerb ? (
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <p className="flex flex-wrap items-baseline gap-x-2 text-sm font-medium text-ink-muted">
+            <span>Отдельная тренировка:</span>
+            <span dir="rtl" lang="ar" className="ar font-semibold text-ink">
+              {pinnedVerb.citation}
+            </span>
+          </p>
+          <button
+            type="button"
+            onClick={onUnpin}
+            className={[
+              'min-h-11 rounded-lg border border-border px-3 text-sm font-medium text-ink-muted transition-colors',
+              'hover:bg-surface-muted hover:text-ink',
+              'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+            ].join(' ')}
+          >
+            ← Все глаголы
+          </button>
+        </div>
+      ) : null}
+
       {/* Header row: tabular counter (story 16) + Завершить on desktop */}
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm font-semibold tabular-nums text-ink-muted" aria-live="polite">

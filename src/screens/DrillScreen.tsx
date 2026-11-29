@@ -35,7 +35,7 @@ import {
 } from '../lib/drill';
 import { usePrefs } from '../store/prefs';
 import { useProgress } from '../store/progress';
-import { allVerbs } from '../data/verbs';
+import { allVerbs, getVerbById } from '../data/verbs';
 import { ActiveDrill } from './ActiveDrill';
 import { DrillSetup } from './DrillSetup';
 import { SessionSummary } from './SessionSummary';
@@ -150,6 +150,19 @@ export function DrillScreen() {
   }, []);
 
   /**
+   * Story 38 «← Все глаголы» unpin from the active view: abort the running
+   * session (answered items are already persisted via the outcome hooks; the
+   * rest is discarded) and return to Drill Setup idle — deliberately NOT the
+   * story-34 Verb Library hand-off of `abortActiveSession`.
+   */
+  const unpinActiveSession = useCallback(() => {
+    returnToSetup();
+  }, [returnToSetup]);
+
+  /** Dataset record for the story-38 pin indicator; `undefined` when not pinned. */
+  const pinnedVerb = pinnedVerbId !== undefined ? getVerbById(pinnedVerbId) : undefined;
+
+  /**
    * Active-phase abort («Завершить» with 0 answered items, story 34):
    * Drill Setup — or the Verb Library for a pinned Single-verb Drill.
    */
@@ -165,6 +178,8 @@ export function DrillScreen() {
     return (
       <ActiveDrill
         session={session}
+        pinnedVerb={pinnedVerb}
+        onUnpin={unpinActiveSession}
         onSessionChange={setSession}
         onComplete={(finished) => {
           setSummary(finished);
