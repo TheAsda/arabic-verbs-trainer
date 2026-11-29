@@ -1,5 +1,6 @@
 import { Navigate, NavLink, Route, Routes, useParams } from 'react-router-dom'
 import { PlaceholderPage } from './components/PlaceholderPage'
+import { DrillScreen } from './screens/DrillScreen'
 import { PrefsProvider } from './store/prefs'
 import { ProgressProvider } from './store/progress'
 
@@ -17,16 +18,6 @@ function tabClassName({ isActive }: { isActive: boolean }) {
       ? 'bg-accent-tint text-accent'
       : 'text-ink-muted hover:bg-surface-muted hover:text-ink',
   ].join(' ')
-}
-
-function DrillPlaceholder() {
-  return (
-    <PlaceholderPage
-      title="Тренировка"
-      description="Здесь появятся настройка тренировки и конструктор спряжений (Приставка → Основа → Окончание)."
-      arabicSample="كَتَبَ"
-    />
-  )
 }
 
 function VerbLibraryPlaceholder() {
@@ -87,7 +78,7 @@ function AppShell() {
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
         <Routes>
-          <Route path="/" element={<DrillPlaceholder />} />
+          <Route path="/" element={<DrillScreen />} />
           <Route path="/verbs" element={<VerbLibraryPlaceholder />} />
           <Route path="/verbs/:id" element={<ConjugationTablePlaceholder />} />
           <Route path="*" element={<Navigate to="/" replace />} />
