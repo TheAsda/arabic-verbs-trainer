@@ -15,8 +15,8 @@
  * - ticket 21: `startPinnedDrill(verbId)` from Verb Library / Conjugation
  *   Table «Тренировать» buttons (Single-verb Drill over the current Verb
  *   Forms / Pronoun Subset / session length prefs).
- * - ticket 20: `startMistakeDrill()` for the Session Summary
- *   «Повторить ошибки (N)» action.
+ * - ticket 20: `startMistakeDrill(summary.repeatMistakes)` for the Session
+ *   Summary «Повторить ошибки (N)» action (story 35: queue exactly N).
  * - tickets 19/20 render the active/summary phases inside `DrillScreen` and
  *   never need this module directly — they own the session state via props.
  */
@@ -29,6 +29,13 @@ export interface DrillLaunch {
   kind: DrillLaunchKind;
   /** Pinned verb id (Single-verb Drill); required when `kind === 'pinned'`. */
   verbId?: string;
+  /**
+   * Exact Mistake Pool item keys (story 35). When given — the Session
+   * Summary's «Повторить ошибки (N)» passes its `repeatMistakes` — the
+   * session queues exactly these keys; when omitted — Drill Setup (story 44)
+   * — the whole accumulated `avt:progress` mistake pool (capped at 30) runs.
+   */
+  mistakeKeys?: readonly string[];
 }
 
 /** Interface `DrillScreen` registers so launches can reach the orchestrator. */
@@ -77,11 +84,13 @@ export function startFilteredDrill(): void {
 }
 
 /**
- * Launch a Mistake Pool session (ignores active filters, capped at 30 by the
- * engine). Ticket 20's Session Summary «Повторить ошибки (N)» uses this.
+ * Launch a Mistake Pool session (ignores active filters). With `keys` — the
+ * story-35 Session Summary «Повторить ошибки (N)» — the session queues
+ * exactly those items (N as shown); without — Drill Setup (story 44) — the
+ * whole accumulated mistake pool, capped at 30 by the engine.
  */
-export function startMistakeDrill(): void {
-  requestDrill({ kind: 'mistakes' });
+export function startMistakeDrill(keys?: readonly string[]): void {
+  requestDrill({ kind: 'mistakes', mistakeKeys: keys });
 }
 
 /**

@@ -94,8 +94,13 @@ export function DrillScreen() {
     (launch: DrillLaunch) => {
       if (launch.kind === 'mistakes') {
         setPinnedVerbId(undefined);
+        // Story 35: when the Session Summary hands over its exact mistake
+        // keys, queue exactly those (N as shown — cap lifted); otherwise
+        // (Drill Setup, story 44) run the whole accumulated pool, capped at 30.
         const mistakeItems = sampleSession(
-          buildMistakePool(allVerbs, mistakePool),
+          launch.mistakeKeys !== undefined
+            ? buildMistakePool(allVerbs, launch.mistakeKeys, Number.POSITIVE_INFINITY)
+            : buildMistakePool(allVerbs, mistakePool),
           'all',
         );
         if (mistakeItems.length > 0) {
