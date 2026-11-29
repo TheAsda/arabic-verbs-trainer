@@ -1,7 +1,7 @@
 import { Navigate, NavLink, Route, Routes } from 'react-router-dom'
-import { PlaceholderPage } from './components/PlaceholderPage'
 import { DrillScreen } from './screens/DrillScreen'
 import { ConjugationTablePage } from './screens/ConjugationTablePage'
+import { VerbLibrary } from './screens/VerbLibrary'
 import { PrefsProvider } from './store/prefs'
 import { ProgressProvider } from './store/progress'
 
@@ -19,15 +19,6 @@ function tabClassName({ isActive }: { isActive: boolean }) {
       ? 'bg-accent-tint text-accent'
       : 'text-ink-muted hover:bg-surface-muted hover:text-ink',
   ].join(' ')
-}
-
-function VerbLibraryPlaceholder() {
-  return (
-    <PlaceholderPage
-      title="Библиотека глаголов"
-      description="Каталог из 30 глаголов с тегами «3 буквы», «4 буквы», «исключения», поиском и прогрессом."
-    />
-  )
 }
 
 /**
@@ -70,7 +61,7 @@ function AppShell() {
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
         <Routes>
           <Route path="/" element={<DrillScreen />} />
-          <Route path="/verbs" element={<VerbLibraryPlaceholder />} />
+          <Route path="/verbs" element={<VerbLibrary />} />
           <Route path="/verbs/:id" element={<ConjugationTablePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
