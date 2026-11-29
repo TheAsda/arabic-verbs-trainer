@@ -1,0 +1,8289 @@
+[
+  {
+    "id": "kataba",
+    "citation": "كَتَبَ",
+    "ru": "писать",
+    "root": "ك-ت-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%83%D8%AA%D8%A8.html",
+    "stems": [
+      "كَتَبْ",
+      "كَتَبَ",
+      "كَتَبُ",
+      "كْتُب",
+      "كْتُبْ",
+      "كْتُبَ",
+      "كْتُبُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "كَتَبْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "كَتَبْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "كَتَبْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "كَتَبَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "كَتَبَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "كَتَبْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "كَتَبَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "كَتَبَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "كَتَبْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "كَتَبْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "كَتَبْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "كَتَبُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "كَتَبْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَتَبْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَكْتُبُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "كْتُب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَكْتُبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَكْتُبِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَكْتُبُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كْتُب",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَكْتُبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَكْتُبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَكْتُبَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كْتُب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَكْتُبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَكْتُبُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "كْتُب",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَكْتُبُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَكْتُبْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كْتُب",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَكْتُبُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كْتُب",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَكْتُبْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كْتُب",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اُكْتُبْ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "كْتُبْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اُكْتُبِي",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "كْتُب",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اُكْتُبَا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "كْتُبَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اُكْتُبُوا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "كْتُبُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اُكْتُبْنَ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "كْتُبْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "dhahaba",
+    "citation": "ذَهَبَ",
+    "ru": "идти",
+    "root": "ذ-ه-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B0%D9%87%D8%A8.html",
+    "stems": [
+      "ذَهَبْ",
+      "ذَهَبَ",
+      "ذَهَبُ",
+      "ذْهَب",
+      "ذْهَبْ",
+      "ذْهَبَ",
+      "ذْهَبُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "ذَهَبْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "ذَهَبْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "ذَهَبْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "ذَهَبَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "ذَهَبَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "ذَهَبْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "ذَهَبَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "ذَهَبَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "ذَهَبْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "ذَهَبْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "ذَهَبْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "ذَهَبُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "ذَهَبْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "ذَهَبْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَذْهَبُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "ذْهَب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَذْهَبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَذْهَبِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَذْهَبُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "ذْهَب",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَذْهَبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَذْهَبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَذْهَبَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "ذْهَب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَذْهَبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَذْهَبُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "ذْهَب",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَذْهَبُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَذْهَبْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "ذْهَب",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَذْهَبُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "ذْهَب",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَذْهَبْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "ذْهَب",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اُذْهَبْ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "ذْهَبْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اُذْهَبِي",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "ذْهَب",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اُذْهَبَا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "ذْهَبَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اُذْهَبُوا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "ذْهَبُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اُذْهَبْنَ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "ذْهَبْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "kharaja",
+    "citation": "خَرَجَ",
+    "ru": "выходить",
+    "root": "خ-ر-ج",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AE%D8%B1%D8%AC.html",
+    "stems": [
+      "خَرَجْ",
+      "خَرَجَ",
+      "خَرَجُ",
+      "خْرُج",
+      "خْرُجْ",
+      "خْرُجَ",
+      "خْرُجُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "خَرَجْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "خَرَجْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "خَرَجْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "خَرَجَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "خَرَجَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "خَرَجْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "خَرَجَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "خَرَجَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "خَرَجْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "خَرَجْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "خَرَجْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "خَرَجُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "خَرَجْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خَرَجْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَخْرُجُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْرُج",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَخْرُجُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَخْرُجِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَخْرُجُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "خْرُج",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَخْرُجُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَخْرُجَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَخْرُجَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "خْرُج",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَخْرُجَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَخْرُجُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "خْرُج",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَخْرُجُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَخْرُجْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "خْرُج",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَخْرُجُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "خْرُج",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَخْرُجْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "خْرُج",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اُخْرُجْ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "خْرُجْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اُخْرُجِي",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "خْرُج",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اُخْرُجَا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "خْرُجَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اُخْرُجُوا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "خْرُجُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اُخْرُجْنَ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "خْرُجْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "dakhala",
+    "citation": "دَخَلَ",
+    "ru": "входить",
+    "root": "د-خ-ل",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AF%D8%AE%D9%84.html",
+    "stems": [
+      "دَخَلْ",
+      "دَخَلَ",
+      "دَخَلُ",
+      "دْخُل",
+      "دْخُلْ",
+      "دْخُلَ",
+      "دْخُلُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "دَخَلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "دَخَلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "دَخَلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "دَخَلَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "دَخَلَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "دَخَلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "دَخَلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "دَخَلَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "دَخَلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "دَخَلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "دَخَلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "دَخَلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "دَخَلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَخَلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَدْخُلُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "دْخُل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَدْخُلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَدْخُلِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَدْخُلُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْخُل",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَدْخُلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَدْخُلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَدْخُلَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْخُل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَدْخُلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَدْخُلُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "دْخُل",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَدْخُلُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَدْخُلْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْخُل",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَدْخُلُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْخُل",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَدْخُلْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْخُل",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اُدْخُلْ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْخُلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اُدْخُلِي",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْخُل",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اُدْخُلَا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْخُلَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اُدْخُلُوا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْخُلُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اُدْخُلْنَ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْخُلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "shariba",
+    "citation": "شَرِبَ",
+    "ru": "пить",
+    "root": "ش-ر-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B4%D8%B1%D8%A8.html",
+    "stems": [
+      "شَرِبْ",
+      "شَرِبَ",
+      "شَرِبُ",
+      "شْرَب",
+      "شْرَبْ",
+      "شْرَبَ",
+      "شْرَبُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "شَرِبْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "شَرِبْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "شَرِبْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "شَرِبَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "شَرِبَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "شَرِبْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "شَرِبَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "شَرِبَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "شَرِبْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "شَرِبْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "شَرِبْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "شَرِبُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "شَرِبْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَرِبْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَشْرَبُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "شْرَب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَشْرَبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَشْرَبِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَشْرَبُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "شْرَب",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَشْرَبُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَشْرَبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَشْرَبَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "شْرَب",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَشْرَبَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَشْرَبُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "شْرَب",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَشْرَبُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَشْرَبْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "شْرَب",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَشْرَبُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "شْرَب",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَشْرَبْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "شْرَب",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِشْرَبْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "شْرَبْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِشْرَبِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "شْرَب",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِشْرَبَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "شْرَبَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِشْرَبُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "شْرَبُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِشْرَبْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "شْرَبْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "amila",
+    "citation": "عَمِلَ",
+    "ru": "работать",
+    "root": "ع-م-ل",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D9%85%D9%84.html",
+    "stems": [
+      "عَمِلْ",
+      "عَمِلَ",
+      "عَمِلُ",
+      "عْمَل",
+      "عْمَلْ",
+      "عْمَلَ",
+      "عْمَلُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "عَمِلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "عَمِلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "عَمِلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "عَمِلَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "عَمِلَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "عَمِلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "عَمِلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "عَمِلَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "عَمِلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "عَمِلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "عَمِلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "عَمِلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "عَمِلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَمِلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَعْمَلُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْمَل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَعْمَلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَعْمَلِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَعْمَلُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْمَل",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَعْمَلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَعْمَلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَعْمَلَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْمَل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَعْمَلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَعْمَلُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "عْمَل",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَعْمَلُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَعْمَلْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْمَل",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَعْمَلُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْمَل",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَعْمَلْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْمَل",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِعْمَلْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْمَلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِعْمَلِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْمَل",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِعْمَلَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْمَلَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِعْمَلُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْمَلُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِعْمَلْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْمَلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "darasa",
+    "citation": "دَرَسَ",
+    "ru": "учиться",
+    "root": "د-ر-س",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AF%D8%B1%D8%B3.html",
+    "stems": [
+      "دَرَسْ",
+      "دَرَسَ",
+      "دَرَسُ",
+      "دْرُس",
+      "دْرُسْ",
+      "دْرُسَ",
+      "دْرُسُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "دَرَسْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "دَرَسْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "دَرَسْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "دَرَسَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "دَرَسَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "دَرَسْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "دَرَسَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "دَرَسَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "دَرَسْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "دَرَسْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "دَرَسْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "دَرَسُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "دَرَسْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "دَرَسْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَدْرُسُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "دْرُس",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَدْرُسُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَدْرُسِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَدْرُسُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْرُس",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَدْرُسُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَدْرُسَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَدْرُسَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْرُس",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَدْرُسَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَدْرُسُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "دْرُس",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَدْرُسُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَدْرُسْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "دْرُس",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَدْرُسُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْرُس",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَدْرُسْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "دْرُس",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اُدْرُسْ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْرُسْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اُدْرُسِي",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْرُس",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اُدْرُسَا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْرُسَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اُدْرُسُوا",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْرُسُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اُدْرُسْنَ",
+          "morphemes": {
+            "prefix": "اُ",
+            "stem": "دْرُسْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "fahima",
+    "citation": "فَهِمَ",
+    "ru": "понимать",
+    "root": "ف-ه-م",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D9%87%D9%85.html",
+    "stems": [
+      "فَهِمْ",
+      "فَهِمَ",
+      "فَهِمُ",
+      "فْهَم",
+      "فْهَمْ",
+      "فْهَمَ",
+      "فْهَمُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "فَهِمْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "فَهِمْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "فَهِمْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "فَهِمَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "فَهِمَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "فَهِمْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "فَهِمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "فَهِمَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "فَهِمْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "فَهِمْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "فَهِمْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "فَهِمُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "فَهِمْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَهِمْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَفْهَمُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "فْهَم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَفْهَمُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَفْهَمِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَفْهَمُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْهَم",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَفْهَمُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَفْهَمَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَفْهَمَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْهَم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَفْهَمَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَفْهَمُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "فْهَم",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَفْهَمُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَفْهَمْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْهَم",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَفْهَمُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْهَم",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَفْهَمْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْهَم",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِفْهَمْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْهَمْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِفْهَمِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْهَم",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِفْهَمَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْهَمَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِفْهَمُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْهَمُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِفْهَمْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْهَمْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "samia",
+    "citation": "سَمِعَ",
+    "ru": "слышать",
+    "root": "س-م-ع",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D9%85%D8%B9.html",
+    "stems": [
+      "سَمِعْ",
+      "سَمِعَ",
+      "سَمِعُ",
+      "سْمَع",
+      "سْمَعْ",
+      "سْمَعَ",
+      "سْمَعُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "سَمِعْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "سَمِعْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "سَمِعْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "سَمِعَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "سَمِعَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "سَمِعْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "سَمِعَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "سَمِعَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "سَمِعْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "سَمِعْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "سَمِعْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "سَمِعُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "سَمِعْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَمِعْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَسْمَعُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "سْمَع",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَسْمَعُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَسْمَعِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَسْمَعُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "سْمَع",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَسْمَعُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَسْمَعَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَسْمَعَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "سْمَع",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَسْمَعَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَسْمَعُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "سْمَع",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَسْمَعُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَسْمَعْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "سْمَع",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَسْمَعُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "سْمَع",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَسْمَعْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "سْمَع",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِسْمَعْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "سْمَعْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِسْمَعِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "سْمَع",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِسْمَعَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "سْمَعَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِسْمَعُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "سْمَعُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِسْمَعْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "سْمَعْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "fataha",
+    "citation": "فَتَحَ",
+    "ru": "открывать",
+    "root": "ف-ت-ح",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D8%AA%D8%AD.html",
+    "stems": [
+      "فَتَحْ",
+      "فَتَحَ",
+      "فَتَحُ",
+      "فْتَح",
+      "فْتَحْ",
+      "فْتَحَ",
+      "فْتَحُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "فَتَحْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "فَتَحْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "فَتَحْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "فَتَحَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "فَتَحَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "فَتَحْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "فَتَحَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "فَتَحَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "فَتَحْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "فَتَحْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "فَتَحْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "فَتَحُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "فَتَحْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَتَحْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَفْتَحُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "فْتَح",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَفْتَحُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَفْتَحِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَفْتَحُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْتَح",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَفْتَحُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَفْتَحَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَفْتَحَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْتَح",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَفْتَحَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَفْتَحُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "فْتَح",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَفْتَحُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَفْتَحْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "فْتَح",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَفْتَحُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْتَح",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَفْتَحْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "فْتَح",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِفْتَحْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْتَحْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِفْتَحِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْتَح",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِفْتَحَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْتَحَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِفْتَحُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْتَحُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِفْتَحْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "فْتَحْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "jalasa",
+    "citation": "جَلَسَ",
+    "ru": "сидеть",
+    "root": "ج-ل-س",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AC%D9%84%D8%B3.html",
+    "stems": [
+      "جَلَسْ",
+      "جَلَسَ",
+      "جَلَسُ",
+      "جْلِس",
+      "جْلِسْ",
+      "جْلِسَ",
+      "جْلِسُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "جَلَسْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "جَلَسْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "جَلَسْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "جَلَسَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "جَلَسَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "جَلَسْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "جَلَسَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "جَلَسَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "جَلَسْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "جَلَسْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "جَلَسْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "جَلَسُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "جَلَسْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَلَسْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَجْلِسُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "جْلِس",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَجْلِسُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَجْلِسِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَجْلِسُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جْلِس",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَجْلِسُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَجْلِسَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَجْلِسَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جْلِس",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَجْلِسَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَجْلِسُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "جْلِس",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَجْلِسُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَجْلِسْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جْلِس",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَجْلِسُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جْلِس",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَجْلِسْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جْلِس",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِجْلِسْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "جْلِسْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِجْلِسِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "جْلِس",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِجْلِسَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "جْلِسَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِجْلِسُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "جْلِسُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِجْلِسْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "جْلِسْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "arafa",
+    "citation": "عَرَفَ",
+    "ru": "знать",
+    "root": "ع-ر-ف",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D8%B1%D9%81.html",
+    "stems": [
+      "عَرَفْ",
+      "عَرَفَ",
+      "عَرَفُ",
+      "عْرِف",
+      "عْرِفْ",
+      "عْرِفَ",
+      "عْرِفُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "عَرَفْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "عَرَفْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "عَرَفْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "عَرَفَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "عَرَفَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "عَرَفْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "عَرَفَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "عَرَفَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "عَرَفْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "عَرَفْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "عَرَفْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "عَرَفُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "عَرَفْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَرَفْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَعْرِفُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْرِف",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَعْرِفُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَعْرِفِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَعْرِفُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْرِف",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَعْرِفُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَعْرِفَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَعْرِفَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْرِف",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَعْرِفَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَعْرِفُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "عْرِف",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَعْرِفُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَعْرِفْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "عْرِف",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَعْرِفُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْرِف",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَعْرِفْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "عْرِف",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِعْرِفْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْرِفْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِعْرِفِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْرِف",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِعْرِفَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْرِفَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِعْرِفُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْرِفُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِعْرِفْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "عْرِفْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "allama",
+    "citation": "عَلَّمَ",
+    "ru": "обучать",
+    "root": "ع-ل-م",
+    "measure": "II",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D9%84%D9%85.html",
+    "stems": [
+      "عَلَّمْ",
+      "عَلَّمَ",
+      "عَلَّمُ",
+      "عَلِّم",
+      "عَلِّمْ",
+      "عَلِّمَ",
+      "عَلِّمُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "عَلَّمْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "عَلَّمْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "عَلَّمْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "عَلَّمَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "عَلَّمَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "عَلَّمْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "عَلَّمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "عَلَّمَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "عَلَّمْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "عَلَّمْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "عَلَّمْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "عَلَّمُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "عَلَّمْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلَّمْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُعَلِّمُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "عَلِّم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُعَلِّمُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُعَلِّمِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُعَلِّمُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عَلِّم",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُعَلِّمُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُعَلِّمَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُعَلِّمَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عَلِّم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُعَلِّمَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُعَلِّمُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "عَلِّم",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُعَلِّمُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُعَلِّمْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عَلِّم",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُعَلِّمُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عَلِّم",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُعَلِّمْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عَلِّم",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "عَلِّمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلِّمْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "عَلِّمِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلِّم",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "عَلِّمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلِّمَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "عَلِّمُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلِّمُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "عَلِّمْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "عَلِّمْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "fakkara",
+    "citation": "فَكَّرَ",
+    "ru": "думать",
+    "root": "ف-ك-ر",
+    "measure": "II",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D9%83%D8%B1.html",
+    "stems": [
+      "فَكَّرْ",
+      "فَكَّرَ",
+      "فَكَّرُ",
+      "فَكِّر",
+      "فَكِّرْ",
+      "فَكِّرَ",
+      "فَكِّرُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "فَكَّرْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "فَكَّرْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "فَكَّرْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "فَكَّرَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "فَكَّرَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "فَكَّرْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "فَكَّرَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "فَكَّرَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "فَكَّرْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "فَكَّرْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "فَكَّرْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "فَكَّرُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "فَكَّرْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكَّرْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُفَكِّرُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "فَكِّر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُفَكِّرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُفَكِّرِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُفَكِّرُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "فَكِّر",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُفَكِّرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُفَكِّرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُفَكِّرَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "فَكِّر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُفَكِّرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُفَكِّرُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "فَكِّر",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُفَكِّرُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُفَكِّرْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "فَكِّر",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُفَكِّرُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "فَكِّر",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُفَكِّرْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "فَكِّر",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "فَكِّرْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكِّرْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "فَكِّرِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكِّر",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "فَكِّرَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكِّرَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "فَكِّرُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكِّرُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "فَكِّرْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "فَكِّرْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "safara",
+    "citation": "سَافَرَ",
+    "ru": "путешествовать",
+    "root": "س-ف-ر",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D8%A7%D9%81%D8%B1.html",
+    "stems": [
+      "سَافَرْ",
+      "سَافَرَ",
+      "سَافَرُ",
+      "سَافِر",
+      "سَافِرْ",
+      "سَافِرَ",
+      "سَافِرُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "سَافَرْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "سَافَرْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "سَافَرْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "سَافَرَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "سَافَرَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "سَافَرْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "سَافَرَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "سَافَرَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "سَافَرْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "سَافَرْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "سَافَرْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "سَافَرُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "سَافَرْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافَرْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُسَافِرُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "سَافِر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُسَافِرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُسَافِرِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُسَافِرُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَافِر",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُسَافِرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُسَافِرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُسَافِرَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَافِر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُسَافِرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُسَافِرُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "سَافِر",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُسَافِرُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُسَافِرْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَافِر",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُسَافِرُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَافِر",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُسَافِرْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَافِر",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "سَافِرْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافِرْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "سَافِرِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافِر",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "سَافِرَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافِرَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "سَافِرُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافِرُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "سَافِرْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَافِرْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "saada",
+    "citation": "سَاعَدَ",
+    "ru": "помогать",
+    "root": "س-ع-د",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D8%A7%D8%B9%D8%AF.html",
+    "stems": [
+      "سَاعَدْ",
+      "سَاعَدَ",
+      "سَاعَدُ",
+      "سَاعِد",
+      "سَاعِدْ",
+      "سَاعِدَ",
+      "سَاعِدُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "سَاعَدْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "سَاعَدْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "سَاعَدْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "سَاعَدَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "سَاعَدَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "سَاعَدْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "سَاعَدَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "سَاعَدَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "سَاعَدْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "سَاعَدْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "سَاعَدْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "سَاعَدُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "سَاعَدْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعَدْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُسَاعِدُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "سَاعِد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُسَاعِدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُسَاعِدِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُسَاعِدُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَاعِد",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُسَاعِدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُسَاعِدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُسَاعِدَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَاعِد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُسَاعِدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُسَاعِدُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "سَاعِد",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُسَاعِدُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُسَاعِدْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "سَاعِد",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُسَاعِدُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَاعِد",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُسَاعِدْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "سَاعِد",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "سَاعِدْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعِدْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "سَاعِدِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعِد",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "سَاعِدَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعِدَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "سَاعِدُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعِدُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "سَاعِدْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "سَاعِدْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "shahada",
+    "citation": "شَاهَدَ",
+    "ru": "смотреть",
+    "root": "ش-ه-د",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B4%D8%A7%D9%87%D8%AF.html",
+    "stems": [
+      "شَاهَدْ",
+      "شَاهَدَ",
+      "شَاهَدُ",
+      "شَاهِد",
+      "شَاهِدْ",
+      "شَاهِدَ",
+      "شَاهِدُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "شَاهَدْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "شَاهَدْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "شَاهَدْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "شَاهَدَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "شَاهَدَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "شَاهَدْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "شَاهَدَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "شَاهَدَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "شَاهَدْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "شَاهَدْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "شَاهَدْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "شَاهَدُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "شَاهَدْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهَدْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُشَاهِدُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "شَاهِد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُشَاهِدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُشَاهِدِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُشَاهِدُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "شَاهِد",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُشَاهِدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُشَاهِدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُشَاهِدَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "شَاهِد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُشَاهِدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُشَاهِدُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "شَاهِد",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُشَاهِدُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُشَاهِدْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "شَاهِد",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُشَاهِدُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "شَاهِد",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُشَاهِدْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "شَاهِد",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "شَاهِدْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهِدْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "شَاهِدِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهِد",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "شَاهِدَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهِدَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "شَاهِدُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهِدُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "شَاهِدْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "شَاهِدْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "arsala",
+    "citation": "أَرْسَلَ",
+    "ru": "отправлять",
+    "root": "ر-س-ل",
+    "measure": "IV",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B1%D8%B3%D9%84.html",
+    "stems": [
+      "أَرْسَلْ",
+      "أَرْسَلَ",
+      "أَرْسَلُ",
+      "رْسِل",
+      "رْسِلْ",
+      "رْسِلَ",
+      "رْسِلُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَرْسَلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَرْسَلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَرْسَلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَرْسَلَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَرْسَلَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَرْسَلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَرْسَلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَرْسَلَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَرْسَلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَرْسَلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَرْسَلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَرْسَلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَرْسَلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرْسَلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُرْسِلُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "رْسِل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُرْسِلُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُرْسِلِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُرْسِلُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رْسِل",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُرْسِلُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُرْسِلَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُرْسِلَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رْسِل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُرْسِلَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُرْسِلُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "رْسِل",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُرْسِلُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُرْسِلْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رْسِل",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُرْسِلُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رْسِل",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُرْسِلْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رْسِل",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "أَرْسِلْ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رْسِلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَرْسِلِي",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رْسِل",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "أَرْسِلَا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رْسِلَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَرْسِلُوا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رْسِلُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَرْسِلْنَ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رْسِلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "akhbara",
+    "citation": "أَخْبَرَ",
+    "ru": "сообщать",
+    "root": "خ-ب-ر",
+    "measure": "IV",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%AE%D8%A8%D8%B1.html",
+    "stems": [
+      "أَخْبَرْ",
+      "أَخْبَرَ",
+      "أَخْبَرُ",
+      "خْبِر",
+      "خْبِرْ",
+      "خْبِرَ",
+      "خْبِرُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَخْبَرْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَخْبَرْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَخْبَرْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَخْبَرَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَخْبَرَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَخْبَرْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَخْبَرَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَخْبَرَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَخْبَرْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَخْبَرْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَخْبَرْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَخْبَرُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَخْبَرْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخْبَرْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُخْبِرُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "خْبِر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُخْبِرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُخْبِرِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُخْبِرُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "خْبِر",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُخْبِرُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُخْبِرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُخْبِرَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "خْبِر",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُخْبِرَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُخْبِرُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "خْبِر",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُخْبِرُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُخْبِرْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "خْبِر",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُخْبِرُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "خْبِر",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُخْبِرْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "خْبِر",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "أَخْبِرْ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْبِرْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَخْبِرِي",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْبِر",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "أَخْبِرَا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْبِرَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَخْبِرُوا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْبِرُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَخْبِرْنَ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "خْبِرْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "tarjama",
+    "citation": "تَرْجَمَ",
+    "ru": "переводить",
+    "root": "ت-ر-ج-م",
+    "measure": "Iq",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AA%D8%B1%D8%AC%D9%85.html",
+    "stems": [
+      "تَرْجَمْ",
+      "تَرْجَمَ",
+      "تَرْجَمُ",
+      "تَرْجِم",
+      "تَرْجِمْ",
+      "تَرْجِمَ",
+      "تَرْجِمُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "تَرْجَمْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَرْجَمْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَرْجَمْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "تَرْجَمَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَرْجَمَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَرْجَمْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "تَرْجَمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَرْجَمَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "تَرْجَمْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَرْجَمْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَرْجَمْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "تَرْجَمُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "تَرْجَمْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجَمْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُتَرْجِمُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُتَرْجِمُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُتَرْجِمِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُتَرْجِمُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُتَرْجِمُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُتَرْجِمَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُتَرْجِمَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "تَرْجِم",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُتَرْجِمَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُتَرْجِمُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُتَرْجِمُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُتَرْجِمْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "تَرْجِم",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُتَرْجِمُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "تَرْجِم",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُتَرْجِمْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "تَرْجِم",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "تَرْجِمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجِمْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَرْجِمِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجِم",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "تَرْجِمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجِمَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَرْجِمُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجِمُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَرْجِمْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "تَرْجِمْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "qala",
+    "citation": "قَالَ",
+    "ru": "говорить",
+    "root": "ق-و-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%82%D8%A7%D9%84.html",
+    "stems": [
+      "قُلْ",
+      "قَالَ",
+      "قَالُ",
+      "قُول",
+      "قُولُ",
+      "قُولَ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "قُلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "قُلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "قُلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "قَالَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَالَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "قَالَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَالَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "قُلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "قَالَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَالَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "قَالَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَالَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "قُلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "قُلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "قُلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "قَالُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَالُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "قُلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَقُولُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "قُول",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَقُولُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُول",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَقُولِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُول",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَقُولُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قُول",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَقُولُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُول",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَقُولَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُول",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَقُولَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قُول",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَقُولَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُول",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَقُولُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "قُول",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَقُولُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُولُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَقُلْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قُلْ",
+            "suffix": "نَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَقُولُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قُولُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَقُلْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قُلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "قُلْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "قُولِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُول",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "قُولَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُولَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "قُولُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُولُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "قُلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قُلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "kana",
+    "citation": "كَانَ",
+    "ru": "быть",
+    "root": "ك-و-ن",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%83%D8%A7%D9%86.html",
+    "stems": [
+      "كُنْ",
+      "كَانَ",
+      "كَانُ",
+      "كُون",
+      "كُونُ",
+      "كُونَ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "كُنْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "كُنْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "كُنْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "كَانَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَانَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "كَانَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَانَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "كُنْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "كَانَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَانَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "كَانَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَانَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "كُنْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "كُنْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "كُنْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "كَانُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كَانُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "كُنْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَكُونُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "كُون",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَكُونُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُون",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَكُونِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُون",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَكُونُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كُون",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَكُونُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُون",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَكُونَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُون",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَكُونَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كُون",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَكُونَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُون",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَكُونُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "كُون",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَكُونُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُونُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَكُنْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "كُنْ",
+            "suffix": "نَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَكُونُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كُونُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَكُنْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "كُنْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "كُنْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "كُونِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُون",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "كُونَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُونَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "كُونُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُونُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "كُنْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُنْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "akala",
+    "citation": "أَكَلَ",
+    "ru": "есть",
+    "root": "أ-ك-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D9%83%D9%84.html",
+    "stems": [
+      "أَكَلْ",
+      "أَكَلَ",
+      "أَكَلُ",
+      "أْكُل",
+      "كُلْ",
+      "كُل",
+      "كُلَ",
+      "كُلُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَكَلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَكَلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَكَلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَكَلَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَكَلَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَكَلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَكَلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَكَلَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَكَلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَكَلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَكَلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَكَلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَكَلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَكَلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "آكُلُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "أْكُل",
+            "suffix": "ُ"
+          },
+          "fusionRule": "hamza_madda"
+        },
+        "2sg_m": {
+          "vocalized": "تَأْكُلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَأْكُلِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَأْكُلُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْكُل",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَأْكُلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَأْكُلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَأْكُلَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْكُل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَأْكُلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَأْكُلُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "أْكُل",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَأْكُلُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَأْكُلْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْكُل",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَأْكُلُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْكُل",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَأْكُلْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْكُل",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "كُلْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "كُلِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُل",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "كُلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُلَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "كُلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُلُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "كُلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "كُلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "akhadha",
+    "citation": "أَخَذَ",
+    "ru": "брать",
+    "root": "أ-خ-ذ",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%AE%D8%B0.html",
+    "stems": [
+      "أَخَذْ",
+      "أَخَذَ",
+      "أَخَذُ",
+      "أْخُذ",
+      "خُذْ",
+      "خُذ",
+      "خُذَ",
+      "خُذُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَخَذْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَخَذْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَخَذْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَخَذَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَخَذَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَخَذْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَخَذَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَخَذَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَخَذْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَخَذْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَخَذْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَخَذُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَخَذْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَخَذْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "آخُذُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "أْخُذ",
+            "suffix": "ُ"
+          },
+          "fusionRule": "hamza_madda"
+        },
+        "2sg_m": {
+          "vocalized": "تَأْخُذُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَأْخُذِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَأْخُذُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْخُذ",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَأْخُذُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَأْخُذَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَأْخُذَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْخُذ",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَأْخُذَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَأْخُذُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "أْخُذ",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَأْخُذُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَأْخُذْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "أْخُذ",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَأْخُذُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْخُذ",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَأْخُذْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "أْخُذ",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "خُذْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خُذْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "خُذِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خُذ",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "خُذَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خُذَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "خُذُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خُذُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "خُذْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "خُذْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "qaraa",
+    "citation": "قَرَأَ",
+    "ru": "читать",
+    "root": "ق-ر-ء",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%82%D8%B1%D8%A3.html",
+    "stems": [
+      "قَرَأْ",
+      "قَرَأَ",
+      "قَرَآ",
+      "قَرَؤُ",
+      "قْرَأ",
+      "قْرَؤُ",
+      "قْرَأْ",
+      "قْرَئ",
+      "قْرَأَ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "قَرَأْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "قَرَأْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "قَرَأْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "قَرَأَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "قَرَأَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "قَرَأْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "قَرَآ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَآ",
+            "suffix": ""
+          }
+        },
+        "3du_f": {
+          "vocalized": "قَرَأَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "قَرَأْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "قَرَأْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "قَرَأْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "قَرَؤُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَؤُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "قَرَأْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "قَرَأْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَقْرَأُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "قْرَأ",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَقْرَأُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَقْرَأِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَقْرَأُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قْرَأ",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَقْرَأُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَقْرَأَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَقْرَأَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قْرَأ",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَقْرَأَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَقْرَأُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "قْرَأ",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَقْرَؤُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَؤُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَقْرَأْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "قْرَأ",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَقْرَؤُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قْرَؤُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَقْرَأْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "قْرَأ",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِقْرَأْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "قْرَأْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِقْرَئِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "قْرَئ",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِقْرَأَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "قْرَأَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِقْرَؤُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "قْرَؤُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِقْرَأْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "قْرَأْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "wasala",
+    "citation": "وَصَلَ",
+    "ru": "прибывать",
+    "root": "و-ص-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%88%D8%B5%D9%84.html",
+    "stems": [
+      "وَصَلْ",
+      "وَصَلَ",
+      "وَصَلُ",
+      "صِل",
+      "صِلْ",
+      "صِلَ",
+      "صِلُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "وَصَلْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "وَصَلْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "وَصَلْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "وَصَلَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "وَصَلَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "وَصَلْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "وَصَلَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "وَصَلَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "وَصَلْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "وَصَلْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "وَصَلْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "وَصَلُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "وَصَلْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "وَصَلْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَصِلُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "صِل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَصِلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَصِلِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَصِلُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "صِل",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَصِلُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَصِلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَصِلَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "صِل",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَصِلَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَصِلُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "صِل",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَصِلُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَصِلْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "صِل",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَصِلُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "صِل",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَصِلْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "صِل",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِصِلْ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "صِلْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِصِلِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "صِل",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "اِصِلَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "صِلَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِصِلُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "صِلُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِصِلْنَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "صِلْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "masha",
+    "citation": "مَشَى",
+    "ru": "ходить",
+    "root": "م-ش-ي",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%85%D8%B4%D9%89.html",
+    "stems": [
+      "مَشَيْ",
+      "مَشَى",
+      "مَشَ",
+      "مَشَيَ",
+      "مَشَوْ",
+      "مْشِي",
+      "مْشِيَ",
+      "مْشُ",
+      "مْشِ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "مَشَيْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "مَشَيْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "مَشَيْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "مَشَى",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَى",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "مَشَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "مَشَيْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "مَشَيَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "مَشَيَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "مَشَيْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "مَشَيْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "مَشَيْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "مَشَوْا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَوْ",
+            "suffix": "ا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "مَشَيْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "مَشَيْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَمْشِي",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَمْشِي",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَمْشِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِي",
+            "suffix": "نَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَمْشِي",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَمْشِي",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "2du": {
+          "vocalized": "تَمْشِيَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَمْشِيَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "مْشِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَمْشِيَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَمْشِي",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَمْشُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَمْشِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "مْشِي",
+            "suffix": "نَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَمْشُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "مْشُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَمْشِينَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "مْشِي",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "اِمْشِ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "مْشِ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "اِمْشِي",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "مْشِي",
+            "suffix": ""
+          }
+        },
+        "2du": {
+          "vocalized": "اِمْشِيَا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "مْشِيَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "اِمْشُوا",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "مْشُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "اِمْشِينَ",
+          "morphemes": {
+            "prefix": "اِ",
+            "stem": "مْشِي",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "jaa",
+    "citation": "جَاءَ",
+    "ru": "приходить",
+    "root": "ج-ي-ء",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AC%D8%A7%D8%A1.html",
+    "stems": [
+      "جِئْ",
+      "جَاءَ",
+      "جَاؤُ",
+      "جِيء",
+      "جِيءَ",
+      "جِيءُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "جِئْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "جِئْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "جِئْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "جَاءَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَاءَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "جَاءَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَاءَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "جِئْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "جَاءَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَاءَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "جَاءَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَاءَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "جِئْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "جِئْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "جِئْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "جَاؤُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جَاؤُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "جِئْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أَجِيءُ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "جِيء",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تَجِيءُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيء",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تَجِيءِينَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيء",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يَجِيءُ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جِيء",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تَجِيءُ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيء",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تَجِيءَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيءَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يَجِيءَانِ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جِيءَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تَجِيءَانِ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيءَ",
+            "suffix": "انِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نَجِيءُ",
+          "morphemes": {
+            "prefix": "نَ",
+            "stem": "جِيء",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تَجِيءُونَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيءُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تَجِيءْنَ",
+          "morphemes": {
+            "prefix": "تَ",
+            "stem": "جِيء",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يَجِيءُونَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جِيءُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يَجِيءْنَ",
+          "morphemes": {
+            "prefix": "يَ",
+            "stem": "جِيء",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "جِئْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "جِيءِي",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِيء",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "جِيءَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِيءَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "جِيءُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِيءُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "جِئْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "جِئْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "arada",
+    "citation": "أَرَادَ",
+    "ru": "хотеть",
+    "root": "ر-و-د",
+    "measure": "IV",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B1%D8%A7%D8%AF.html",
+    "stems": [
+      "أَرَدْ",
+      "أَرَادَ",
+      "أَرَادُ",
+      "رِيد",
+      "رِدْ",
+      "رِيدَ",
+      "رِيدُ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَرَدْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَرَدْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَرَدْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَرَادَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَادَ",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَرَادَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَادَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَرَدْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَرَادَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَادَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَرَادَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَادَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَرَدْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَرَدْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَرَدْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَرَادُوا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَادُ",
+            "suffix": "وا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَرَدْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَرَدْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُرِيدُ",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "رِيد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُرِيدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "ُ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُرِيدِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "ِينَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُرِيدُ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رِيد",
+            "suffix": "ُ"
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُرِيدُ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "ُ"
+          }
+        },
+        "2du": {
+          "vocalized": "تُرِيدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُرِيدَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رِيد",
+            "suffix": "َانِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُرِيدَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "َانِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُرِيدُ",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "رِيد",
+            "suffix": "ُ"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُرِيدُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "ُونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُرِيدْنَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "رِيد",
+            "suffix": "ْنَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُرِيدُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رِيد",
+            "suffix": "ُونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُرِيدْنَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "رِيد",
+            "suffix": "ْنَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "أَرِدْ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رِدْ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَرِيدِي",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رِيد",
+            "suffix": "ِي"
+          }
+        },
+        "2du": {
+          "vocalized": "أَرِيدَا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رِيدَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَرِيدُوا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رِيدُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَرِدْنَ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "رِدْ",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "aata",
+    "citation": "أَعْطَى",
+    "ru": "давать",
+    "root": "ع-ط-و",
+    "measure": "IV",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B9%D8%B7%D9%89.html",
+    "stems": [
+      "أَعْطَيْ",
+      "أَعْطَى",
+      "أَعْطَ",
+      "أَعْطَيَ",
+      "أَعْطَوْ",
+      "عْطِي",
+      "عْطِيَ",
+      "عْطُ",
+      "عْطِ"
+    ],
+    "conjugations": {
+      "past": {
+        "1sg": {
+          "vocalized": "أَعْطَيْتُ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تُ"
+          }
+        },
+        "2sg_m": {
+          "vocalized": "أَعْطَيْتَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تَ"
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَعْطَيْتِ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تِ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "أَعْطَى",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَى",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "أَعْطَتْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَ",
+            "suffix": "تْ"
+          }
+        },
+        "2du": {
+          "vocalized": "أَعْطَيْتُمَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تُمَا"
+          }
+        },
+        "3du_m": {
+          "vocalized": "أَعْطَيَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيَ",
+            "suffix": "ا"
+          }
+        },
+        "3du_f": {
+          "vocalized": "أَعْطَيَتَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيَ",
+            "suffix": "تَا"
+          }
+        },
+        "1pl": {
+          "vocalized": "أَعْطَيْنَا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "نَا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَعْطَيْتُمْ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تُمْ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَعْطَيْتُنَّ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "تُنَّ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "أَعْطَوْا",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَوْ",
+            "suffix": "ا"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "أَعْطَيْنَ",
+          "morphemes": {
+            "prefix": "",
+            "stem": "أَعْطَيْ",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "present": {
+        "1sg": {
+          "vocalized": "أُعْطِي",
+          "morphemes": {
+            "prefix": "أُ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "2sg_m": {
+          "vocalized": "تُعْطِي",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "تُعْطِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِي",
+            "suffix": "نَ"
+          }
+        },
+        "3sg_m": {
+          "vocalized": "يُعْطِي",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "3sg_f": {
+          "vocalized": "تُعْطِي",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "2du": {
+          "vocalized": "تُعْطِيَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_m": {
+          "vocalized": "يُعْطِيَانِ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عْطِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "3du_f": {
+          "vocalized": "تُعْطِيَانِ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِيَ",
+            "suffix": "انِ"
+          }
+        },
+        "1pl": {
+          "vocalized": "نُعْطِي",
+          "morphemes": {
+            "prefix": "نُ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "2pl_m": {
+          "vocalized": "تُعْطُونَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطُ",
+            "suffix": "ونَ"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "تُعْطِينَ",
+          "morphemes": {
+            "prefix": "تُ",
+            "stem": "عْطِي",
+            "suffix": "نَ"
+          }
+        },
+        "3pl_m": {
+          "vocalized": "يُعْطُونَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عْطُ",
+            "suffix": "ونَ"
+          }
+        },
+        "3pl_f": {
+          "vocalized": "يُعْطِينَ",
+          "morphemes": {
+            "prefix": "يُ",
+            "stem": "عْطِي",
+            "suffix": "نَ"
+          }
+        }
+      },
+      "imperative": {
+        "2sg_m": {
+          "vocalized": "أَعْطِ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْطِ",
+            "suffix": ""
+          }
+        },
+        "2sg_f": {
+          "vocalized": "أَعْطِي",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْطِي",
+            "suffix": ""
+          }
+        },
+        "2du": {
+          "vocalized": "أَعْطِيَا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْطِيَ",
+            "suffix": "ا"
+          }
+        },
+        "2pl_m": {
+          "vocalized": "أَعْطُوا",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْطُ",
+            "suffix": "وا"
+          }
+        },
+        "2pl_f": {
+          "vocalized": "أَعْطِينَ",
+          "morphemes": {
+            "prefix": "أَ",
+            "stem": "عْطِي",
+            "suffix": "نَ"
+          }
+        }
+      }
+    }
+  }
+]
