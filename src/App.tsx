@@ -1,6 +1,7 @@
-import { Navigate, NavLink, Route, Routes, useParams } from 'react-router-dom'
+import { Navigate, NavLink, Route, Routes } from 'react-router-dom'
 import { PlaceholderPage } from './components/PlaceholderPage'
 import { DrillScreen } from './screens/DrillScreen'
+import { ConjugationTablePage } from './screens/ConjugationTablePage'
 import { PrefsProvider } from './store/prefs'
 import { ProgressProvider } from './store/progress'
 
@@ -25,16 +26,6 @@ function VerbLibraryPlaceholder() {
     <PlaceholderPage
       title="Библиотека глаголов"
       description="Каталог из 30 глаголов с тегами «3 буквы», «4 буквы», «исключения», поиском и прогрессом."
-    />
-  )
-}
-
-function ConjugationTablePlaceholder() {
-  const { id } = useParams<{ id: string }>()
-  return (
-    <PlaceholderPage
-      title="Таблица спряжения"
-      description={`Полная парадигма глагола «${id ?? ''}» по формам: прошедшее, настоящее, повелительное.`}
     />
   )
 }
@@ -80,7 +71,7 @@ function AppShell() {
         <Routes>
           <Route path="/" element={<DrillScreen />} />
           <Route path="/verbs" element={<VerbLibraryPlaceholder />} />
-          <Route path="/verbs/:id" element={<ConjugationTablePlaceholder />} />
+          <Route path="/verbs/:id" element={<ConjugationTablePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
