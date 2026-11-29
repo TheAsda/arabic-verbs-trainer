@@ -1,0 +1,332 @@
+[
+  {
+    "id": "kataba",
+    "citation": "كَتَبَ",
+    "ru": "писать",
+    "root": "ك-ت-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%83%D8%AA%D8%A8.html"
+  },
+  {
+    "id": "dhahaba",
+    "citation": "ذَهَبَ",
+    "ru": "идти",
+    "root": "ذ-ه-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B0%D9%87%D8%A8.html"
+  },
+  {
+    "id": "kharaja",
+    "citation": "خَرَجَ",
+    "ru": "выходить",
+    "root": "خ-ر-ج",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AE%D8%B1%D8%AC.html"
+  },
+  {
+    "id": "dakhala",
+    "citation": "دَخَلَ",
+    "ru": "входить",
+    "root": "د-خ-ل",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AF%D8%AE%D9%84.html"
+  },
+  {
+    "id": "shariba",
+    "citation": "شَرِبَ",
+    "ru": "пить",
+    "root": "ش-ر-ب",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B4%D8%B1%D8%A8.html"
+  },
+  {
+    "id": "amila",
+    "citation": "عَمِلَ",
+    "ru": "работать",
+    "root": "ع-م-ل",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D9%85%D9%84.html"
+  },
+  {
+    "id": "darasa",
+    "citation": "دَرَسَ",
+    "ru": "учиться",
+    "root": "د-ر-س",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AF%D8%B1%D8%B3.html"
+  },
+  {
+    "id": "fahima",
+    "citation": "فَهِمَ",
+    "ru": "понимать",
+    "root": "ف-ه-م",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D9%87%D9%85.html"
+  },
+  {
+    "id": "samia",
+    "citation": "سَمِعَ",
+    "ru": "слышать",
+    "root": "س-م-ع",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D9%85%D8%B9.html"
+  },
+  {
+    "id": "fataha",
+    "citation": "فَتَحَ",
+    "ru": "открывать",
+    "root": "ف-ت-ح",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D8%AA%D8%AD.html"
+  },
+  {
+    "id": "jalasa",
+    "citation": "جَلَسَ",
+    "ru": "сидеть",
+    "root": "ج-ل-س",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AC%D9%84%D8%B3.html"
+  },
+  {
+    "id": "arafa",
+    "citation": "عَرَفَ",
+    "ru": "знать",
+    "root": "ع-ر-ف",
+    "measure": "I",
+    "tags": [
+      "3 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D8%B1%D9%81.html"
+  },
+  {
+    "id": "allama",
+    "citation": "عَلَّمَ",
+    "ru": "обучать",
+    "root": "ع-ل-م",
+    "measure": "II",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B9%D9%84%D9%85.html"
+  },
+  {
+    "id": "fakkara",
+    "citation": "فَكَّرَ",
+    "ru": "думать",
+    "root": "ف-ك-ر",
+    "measure": "II",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%81%D9%83%D8%B1.html"
+  },
+  {
+    "id": "safara",
+    "citation": "سَافَرَ",
+    "ru": "путешествовать",
+    "root": "س-ف-ر",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D8%A7%D9%81%D8%B1.html"
+  },
+  {
+    "id": "saada",
+    "citation": "سَاعَدَ",
+    "ru": "помогать",
+    "root": "س-ع-د",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B3%D8%A7%D8%B9%D8%AF.html"
+  },
+  {
+    "id": "shahada",
+    "citation": "شَاهَدَ",
+    "ru": "смотреть",
+    "root": "ش-ه-د",
+    "measure": "III",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%B4%D8%A7%D9%87%D8%AF.html"
+  },
+  {
+    "id": "arsala",
+    "citation": "أَرْسَلَ",
+    "ru": "отправлять",
+    "root": "ر-س-ل",
+    "measure": "IV",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B1%D8%B3%D9%84.html"
+  },
+  {
+    "id": "akhbara",
+    "citation": "أَخْبَرَ",
+    "ru": "сообщать",
+    "root": "خ-ب-ر",
+    "measure": "IV",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%AE%D8%A8%D8%B1.html"
+  },
+  {
+    "id": "tarjama",
+    "citation": "تَرْجَمَ",
+    "ru": "переводить",
+    "root": "ت-ر-ج-م",
+    "measure": "Iq",
+    "tags": [
+      "4 буквы"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AA%D8%B1%D8%AC%D9%85.html"
+  },
+  {
+    "id": "qala",
+    "citation": "قَالَ",
+    "ru": "говорить",
+    "root": "ق-و-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%82%D8%A7%D9%84.html"
+  },
+  {
+    "id": "kana",
+    "citation": "كَانَ",
+    "ru": "быть",
+    "root": "ك-و-ن",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%83%D8%A7%D9%86.html"
+  },
+  {
+    "id": "akala",
+    "citation": "أَكَلَ",
+    "ru": "есть",
+    "root": "أ-ك-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D9%83%D9%84.html"
+  },
+  {
+    "id": "akhadha",
+    "citation": "أَخَذَ",
+    "ru": "брать",
+    "root": "أ-خ-ذ",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%AE%D8%B0.html"
+  },
+  {
+    "id": "qaraa",
+    "citation": "قَرَأَ",
+    "ru": "читать",
+    "root": "ق-ر-ء",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%82%D8%B1%D8%A3.html"
+  },
+  {
+    "id": "wasala",
+    "citation": "وَصَلَ",
+    "ru": "прибывать",
+    "root": "و-ص-ل",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%88%D8%B5%D9%84.html"
+  },
+  {
+    "id": "masha",
+    "citation": "مَشَى",
+    "ru": "ходить",
+    "root": "م-ش-ي",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D9%85%D8%B4%D9%89.html"
+  },
+  {
+    "id": "jaa",
+    "citation": "جَاءَ",
+    "ru": "приходить",
+    "root": "ج-ي-ء",
+    "measure": "I",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%AC%D8%A7%D8%A1.html"
+  },
+  {
+    "id": "arada",
+    "citation": "أَرَادَ",
+    "ru": "хотеть",
+    "root": "ر-و-د",
+    "measure": "IV",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B1%D8%A7%D8%AF.html"
+  },
+  {
+    "id": "aata",
+    "citation": "أَعْطَى",
+    "ru": "давать",
+    "root": "ع-ط-و",
+    "measure": "IV",
+    "tags": [
+      "исключения"
+    ],
+    "reversoUrl": "https://conjugator.reverso.net/conjugation-arabic-verb-%D8%A3%D8%B9%D8%B7%D9%89.html"
+  }
+]
