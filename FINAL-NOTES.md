@@ -157,3 +157,27 @@ Additional throwaway verification (run via esbuild-bundled scripts from /tmp,
   resilience, drill engine end-to-end) were run from `/tmp` and deliberately
   **not committed**, honoring §Testing Decisions (no automated test suite in
   v1). Everything else was fixed in place with granular commits.
+
+## Review decisions (post-merge two-axis review, branch `review-fixes`)
+
+Two review findings were documented-not-refactored — accepted for v1 with
+rationale (regression risk outweighs the value of a restructure this late):
+
+1. **Picker morpheme string-triple kept** — `PickerSelection` /
+   `ResolvedPickerSelection` stay positional `{ prefix, stem, suffix }`
+   strings keyed implicitly by `PickerSlotKey`, not a slot-keyed record with
+   generic accessors. The shape mirrors the engine's `[prefix, stem, suffix]`
+   tuple results (`PickerAttemptResult.slotResults`) and `joinMorphemes`'s
+   three-argument signature; every consumer (ActiveDrill,
+   MorphologicalPicker, pickerModel) already agrees on the order, and the
+   story-23 tatweel work deliberately kept the shape untouched — changing it
+   would ripple through validation, preview and feedback for no behavioral
+   gain in v1.
+
+2. **ActiveDrill.tsx kept as one file** (~600 lines) — the active-drill view
+   owns attempt state, the Enter wiring, the peek overlay, and mobile/desktop
+   branching that share state; splitting it would require threading ~10 props
+   or new context boundaries through freshly-cut seams. The screen is stable,
+   tsc-clean, and manually verified; a split is a v2 refactor, not a review
+   fix. (Its only coupling outward — `pinnedVerb`/`onUnpin`, story 38 — went
+   through two explicit props on the existing interface.)
