@@ -1,5 +1,7 @@
 import { Navigate, NavLink, Route, Routes, useParams } from 'react-router-dom'
 import { PlaceholderPage } from './components/PlaceholderPage'
+import { PrefsProvider } from './store/prefs'
+import { ProgressProvider } from './store/progress'
 
 /**
  * Header tabs are 44px+ touch targets (min-h-11) with accent styling on the
@@ -46,7 +48,21 @@ function ConjugationTablePlaceholder() {
   )
 }
 
+/**
+ * Mount-level state providers (spec §5). Screens consume `usePrefs()` /
+ * `useProgress()`; the providers own nothing but persisted state.
+ */
 export default function App() {
+  return (
+    <PrefsProvider>
+      <ProgressProvider>
+        <AppShell />
+      </ProgressProvider>
+    </PrefsProvider>
+  )
+}
+
+function AppShell() {
   return (
     <div className="flex min-h-svh flex-col bg-canvas">
       {/* Single-row 56px sticky header (spec §1) */}
