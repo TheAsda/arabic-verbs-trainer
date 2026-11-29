@@ -59,7 +59,7 @@ import {
 } from '../lib/drill';
 import { joinMorphemes } from '../lib/joinMorphemes';
 import { normalizeTypedInput, isTypingAnswerCorrect } from '../lib/typingAnswer';
-import { VERB_FORM_LABELS } from '../lib/labels';
+import { VERB_FORM_LABELS, INPUT_MODE_OPTIONS } from '../lib/labels';
 import {
   MorphologicalPicker,
   PickerPreview,
@@ -111,12 +111,6 @@ function useIsDesktop(): boolean {
   }, []);
   return isDesktop;
 }
-
-/** Russian labels for the Input Mode segmented control (same copy as Drill Setup). */
-const INPUT_MODE_OPTIONS = [
-  { value: 'picker', label: 'Конструктор' },
-  { value: 'typing', label: 'Клавиатура' },
-] as const;
 
 /** Canonical reveal of the vocalized answer for «Не знаю» / peek resolutions. */
 function RevealAnswer({
