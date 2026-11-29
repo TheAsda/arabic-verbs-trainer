@@ -11,6 +11,7 @@
  */
 
 import type { JoinMorphemesResult } from '../../lib/joinMorphemes';
+import { IsolatedArabicRuns } from '../IsolatedArabicRuns';
 
 /** Overall preview tint; driven by the drill feedback state when present. */
 export type PickerPreviewState = 'neutral' | 'correct' | 'wrong';
@@ -55,7 +56,8 @@ export function PickerPreview({ preview, state = 'neutral' }: PickerPreviewProps
       </div>
       {preview.fusionApplied && preview.fusionNote ? (
         <p className="mt-1 inline-flex items-center rounded-full border border-fusion-border bg-fusion-surface px-2.5 py-0.5 text-xs font-semibold text-fusion">
-          {preview.fusionNote}
+          {/* Mixed RU+AR string: Arabic fragments bidi-isolated (user story 49). */}
+          <IsolatedArabicRuns text={preview.fusionNote} />
         </p>
       ) : null}
     </div>

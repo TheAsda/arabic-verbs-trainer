@@ -23,6 +23,7 @@ import {
   type TagFilter,
 } from '../library';
 import { startPinnedDrill } from './sessionController';
+import { IsolatedArabicRuns } from '../components/IsolatedArabicRuns';
 import { useProgress } from '../store/progress';
 import type { Verb } from '../types/verb';
 
@@ -174,7 +175,8 @@ export function VerbLibrary() {
             })}
           </div>
           <p className="text-xs leading-5 text-ink-muted">
-            Поиск не зависит от огласовок: «كتب» найдёт «كَتَبَ». Корень можно вводить с дефисами.
+            {/* Mixed RU+AR hint: Arabic fragments bidi-isolated (user story 49). */}
+            <IsolatedArabicRuns text="Поиск не зависит от огласовок: «كتب» найдёт «كَتَبَ». Корень можно вводить с дефисами." />
           </p>
         </div>
       </section>

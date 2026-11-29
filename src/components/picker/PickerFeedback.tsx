@@ -9,6 +9,7 @@
  */
 
 import { HAMZA_MADDA_FUSION_NOTE } from '../../lib/joinMorphemes';
+import { IsolatedArabicRuns } from '../IsolatedArabicRuns';
 import type { PickerFeedbackModel } from './pickerModel';
 
 export type PickerFeedbackProps = PickerFeedbackModel;
@@ -36,7 +37,8 @@ export function PickerFeedback({ attempt, entry }: PickerFeedbackProps) {
         </span>
         {!correct && entry.fusionRule === 'hamza_madda' ? (
           <span className="inline-flex items-center rounded-full border border-fusion-border bg-fusion-surface px-2.5 py-0.5 text-xs font-semibold text-fusion">
-            {HAMZA_MADDA_FUSION_NOTE}
+            {/* Mixed RU+AR string: Arabic fragments bidi-isolated (user story 49). */}
+            <IsolatedArabicRuns text={HAMZA_MADDA_FUSION_NOTE} />
           </span>
         ) : null}
       </div>
