@@ -8,8 +8,10 @@
  *
  * Conventions:
  * - Slot values are display forms derived from the dataset via
- *   {@link withDisplayTatweel}: affix values carry an anchoring tatweel (`ـ`)
- *   so leading/trailing bare harakat never float on dotted circles (story 23);
+ *   {@link withDisplayTatweel}: affix values carry a leading anchoring
+ *   tatweel (`ـ`) only when they START with a bare harakat (story 23), so it
+ *   never floats on a dotted circle; trailing harakat sit on their letter, so
+ *   endings render standalone without a connecting kashida tail.
  *   `joinMorphemes` strips the tatweel when joining for the live preview.
  * - The empty string `""` is the explicit ∅ («нет») option. It is guaranteed
  *   first in the prefix/suffix option lists (stem slots never offer ∅ — a verb

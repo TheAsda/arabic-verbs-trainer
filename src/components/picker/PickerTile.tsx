@@ -1,9 +1,10 @@
 /**
  * One selectable morpheme tile of the Morphological Picker — ticket 16.
  *
- * Displays the dataset's display form verbatim (harakat and anchoring tatweel
- * included, spec user story 23). The empty string renders the explicit ∅
- * («нет») tile for empty affix slots (user story 21).
+ * Displays the dataset's display form verbatim (harakat included; a leading
+ * bare harakat carries an anchoring tatweel per spec user story 23). The
+ * empty string renders the explicit ∅ («нет») tile for empty affix slots
+ * (user story 21).
  *
  * Touch target ≥ 44px tall on every breakpoint (`min-h-11`, `sm:min-h-13`).
  */
@@ -24,7 +25,7 @@ export type PickerTileState =
   | 'wrong-picked';
 
 export interface PickerTileProps {
-  /** Display form of the morpheme (may carry tatweel); `''` renders the ∅ tile. */
+  /** Display form of the morpheme (leading harakat may carry a tatweel anchor); `''` renders the ∅ tile. */
   value: string;
   selected: boolean;
   state?: PickerTileState;

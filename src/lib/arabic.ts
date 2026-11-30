@@ -10,7 +10,11 @@
  *   such as `ا` + `\u0653` (maddah above) are first composed into `آ` and survive stripping.
  */
 
-/** Arabic tatweel (kashida) used to anchor harakat on standalone tile display forms. */
+/**
+ * Arabic tatweel (kashida) used to anchor a LEADING haraka on standalone tile
+ * display forms (e.g. `ـْنَ`); never appended, so letters keep their
+ * standalone shape.
+ */
 export const TATWEEL = '\u0640';
 
 const TATWEEL_PATTERN = /\u0640/g;
@@ -27,16 +31,18 @@ export function normalizeArabic(text: string): string {
   return text.normalize('NFC');
 }
 
-/** Remove display tatweel (`ـ`) used only to anchor harakat on tiles. */
+/** Remove display tatweel (`ـ`) used only to anchor a leading haraka on tiles. */
 export function stripTatweel(text: string): string {
   return text.replace(TATWEEL_PATTERN, '');
 }
 
 /**
- * True for a single combining mark that cannot open or close a string: the
+ * True for a single combining mark that cannot open a string: the
  * harakat range `\u064B`–`\u065F` (short vowels, shadda, sukun) or the
- * superscript alef `\u0670`. At a string edge such a mark has no base glyph
- * and floats on a dotted circle when rendered standalone.
+ * superscript alef `\u0670`. At the START of a string such a mark has no
+ * base glyph and floats on a dotted circle when rendered standalone. A mark
+ * at the END of a string always has the preceding letter as its base, so it
+ * needs no anchor.
  */
 const MARK_CODE_POINT_PATTERN = /^[\u064B-\u065F\u0670]$/;
 
@@ -45,21 +51,20 @@ function isCombiningMark(char: string): boolean {
 }
 
 /**
- * Anchor a morpheme for standalone tile display: prepend a tatweel when the
- * FIRST code point is a combining mark and append one when the LAST is, so
- * leading/trailing bare harakat never float on a dotted circle (spec user
- * story 23). The morpheme's own code points are untouched. A lone combining
- * mark takes a single leading anchor. Display-only: `cleanMorpheme` /
- * `joinMorphemes` strip the anchors when morphemes are joined, and the
- * dataset itself stays untouched.
+ * Anchor a morpheme for standalone tile display: prepend a tatweel ONLY when
+ * the FIRST code point is a combining mark, so a leading bare harakat never
+ * floats on a dotted circle (spec user story 23). Trailing harakat are left
+ * bare on purpose: a closing mark sits on the preceding letter, so endings
+ * such as `نَ` or `تُنَّ` render the letter in its standalone (final)
+ * shape instead of gaining a connecting kashida tail. The morpheme's own
+ * code points are otherwise untouched; a lone combining mark takes a single
+ * leading anchor. Display-only: `cleanMorpheme` / `joinMorphemes` strip the
+ * anchors when morphemes are joined, and the dataset itself stays untouched.
  */
 export function withDisplayTatweel(morpheme: string): string {
   const chars = [...morpheme];
   if (chars.length === 0) return morpheme;
-  let out = morpheme;
-  if (isCombiningMark(chars[0])) out = TATWEEL + out;
-  if (chars.length > 1 && isCombiningMark(chars[chars.length - 1])) out = `${out}${TATWEEL}`;
-  return out;
+  return isCombiningMark(chars[0]) ? TATWEEL + morpheme : morpheme;
 }
 
 /**
