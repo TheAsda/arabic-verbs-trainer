@@ -59,7 +59,7 @@ function AppShell() {
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-3 py-3 sm:px-4 sm:py-8">
         <Routes>
           <Route path="/" element={<DrillScreen />} />
           <Route path="/verbs" element={<VerbLibrary />} />
